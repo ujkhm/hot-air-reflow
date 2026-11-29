@@ -1,0 +1,34 @@
+﻿Item,Name,,,Qty,Description
+核心部件,,,,,
+1,Circuit board,,,1,電路板 BOM：BOM/circuit-board-bom.csv。互動式 HTML BOM：BOM/circuit-board-interactive-bom.html。兩者都在專案根目錄的 BOM 資料夾。
+2,加熱棒,,,4,每支200W四支共800W
+3,5.1k電阻,,,4,按鍵檢測用，如果有能力強烈建議使用修改後的PCB，如果使用修正後的PCB則此項可忽略
+4,10k電阻,,,3,同上
+5,20k電阻,,,5,同上
+6,馬達,,,1,驅動熱風循環扇葉
+7,M?螺絲,,,?,固定馬達
+8,扇葉,,,1,買給氣炸鍋用的那種，直徑10mm，我買到的是直徑5mm的D型孔(這會影響到後須採買)，我的購買連結https://item.taobao.com/item.htm?id=997550836345&mi_id=0000Ep-c0Wct7BhDdIsxD2OrdojhEjTGfD_iSveER9NXnD0&spm=tbpc.boughtlist.suborder_itemtitle.1.4f442e8dSbeIIn
+9,軸套,,,2,用來前後限位扇葉
+10,聯軸器,,,1,?-? 連接D形軸與馬達軸
+11,D形軸,,,1,扇葉裝在這根上，扇葉孔徑形狀與這根有關係
+12,伺服馬達,,,2,用於排風時進氣與出氣口控制
+13,溫度保險絲,,,1,300度
+14,過流保險絲,,,1,8A的慢融保險絲
+15,TO-202散熱片,,,1,裝在TRAIC上，MOS和續流二極體發熱量不高不用裝
+16,絕緣墊片(有孔),,,1,專門給TO220用的
+17,絕緣粒,,,1,同上
+18,M3螺絲,,,1,把TRAIC鎖上散熱片用
+19,MAX6675模組,,,2,連接K型熱電偶與MCU
+20,K型熱電偶,,,2,"連接MAX6675模組，一個放在加熱棒出風，一個放在循環扇出風，我的購買連結(選擇 ""探針50mm 1米線"" 的選項)https://item.taobao.com/item.htm?from=cart&id=628602856898&mi_id=00000RULdLBuHUgOkwfDf-i8qtX_GinM6aqibv0ybnvpVnE&skuId=4639875766265&spm=a1z0d.6639537%2F202410.item.d628602856898.3d385886pbUkzb&upStreamPrice=500"
+21,M8羅母,,,2,固定熱電偶，要可以承受高溫以及儘量材質與熱電偶相同
+22,18AWG耐高溫線,,,?,整機電源配線
+23,冷壓端子,,,?,配合耐高溫線使用
+24,1.8吋TFT屏(帶按鍵),,,1,主要UI，購買連結https://detail.tmall.com/item.htm?id=750381327964&mi_id=0000bGfyZ0M0Gsh3rHwG81xnbkO8xg0qJKAk0HCz4uboS3A&spm=tbpc.boughtlist.suborder_itemtitle.1.3d902e8dgpfyr0
+25,杜邦線,,,?,單芯線也可，連接各模組用
+,,,,,
+結構件,,,,,
+26,整版內膽,,,1,訂製，工程PDF檔在根目錄FreeCAD資料夾下
+27,連接角碼,,,?,整台機器連接用
+28,鉚釘,,,?,同上
+29,304防火門合頁,,,2,降溫時進風雨出風各一
+30,50mm直徑風管,,,1,長度按需購買
