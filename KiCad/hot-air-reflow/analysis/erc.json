@@ -1,0 +1,1358 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-12T20:38:17+0800",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/1a675b60-0ebf-4826-81c2-c39b19d63c32",
+            "violations": [
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 3 [PC14, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 0.9525
+                            },
+                            "uuid": "1808d671-2940-4182-a72c-7436fc21dde8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 4 [PC15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 0.9779
+                            },
+                            "uuid": "36c3c16c-917d-4e35-ab97-a014fd73c673"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 39 [PB3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.1049
+                            },
+                            "uuid": "bee20c0d-b181-4395-90ac-8b1ce3edd5a8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 40 [PB4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.1303
+                            },
+                            "uuid": "fedbc14c-b0b2-4a34-82ad-7d41033872b0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 41 [PB5, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.1557
+                            },
+                            "uuid": "dc7f3520-5ebf-4183-a466-777072ead943"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 42 [PB6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.1811
+                            },
+                            "uuid": "5e43b2c9-73d4-49ef-a3f1-8d690eee44ac"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 43 [PB7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.2065
+                            },
+                            "uuid": "a19d7ead-e95f-4df8-83bc-e428773ab27c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 45 [PB8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.2319
+                            },
+                            "uuid": "7c66da27-02cc-4e9e-a765-9c7d5b72d48d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 46 [PB9, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.2573
+                            },
+                            "uuid": "8f47cf9c-63a6-441b-9bbf-486aa7d23a2f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "輸入電源接腳不受任何輸出電源接腳驅動",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR02 接腳 1 [Power input, Line]",
+                            "pos": {
+                                "x": 3.5687,
+                                "y": 0.6604
+                            },
+                            "uuid": "99935997-91a0-405e-9a50-271284b28b79"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 10 [PA0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.7465,
+                                "y": 0.7493
+                            },
+                            "uuid": "620581ed-1621-41ba-bfc0-f70305835e0e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 11 [PA1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.7465,
+                                "y": 0.7747
+                            },
+                            "uuid": "8f8603df-b08b-47b8-8fdf-f2016f4eb751"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 29 [PA8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.7465,
+                                "y": 0.9525
+                            },
+                            "uuid": "46195c68-ba92-4475-9926-1f7ec2d42195"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 30 [PA9, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.7465,
+                                "y": 0.9779
+                            },
+                            "uuid": "efbd10ac-a027-4e14-92fd-7e3ba2ef820f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "輸入電源接腳不受任何輸出電源接腳驅動",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 接腳 1 [Power input, Line]",
+                            "pos": {
+                                "x": 3.5814,
+                                "y": 1.4859
+                            },
+                            "uuid": "2412bec3-9e4b-41ad-88ab-6b058a6e0618"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 31 [PA10, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.7465,
+                                "y": 1.0033
+                            },
+                            "uuid": "bb6fd517-4324-4679-9a5c-024113fb4f9a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 33 [PA12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.7465,
+                                "y": 1.0541
+                            },
+                            "uuid": "473ad2b6-dfa2-4a14-a174-0a7decc9ffa5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "接腳未連接",
+                    "items": [
+                        {
+                            "description": "Symbol U1 接腳 38 [PA15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.7465,
+                                "y": 1.1303
+                            },
+                            "uuid": "82bc0497-96c2-4bae-9d6e-89a55585ea05"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol P1 接腳 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.3937,
+                                "y": 0.508
+                            },
+                            "uuid": "51ddf88b-0cba-4b8e-b0e5-c291f181535b"
+                        },
+                        {
+                            "description": "Symbol C1 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.4699,
+                                "y": 0.508
+                            },
+                            "uuid": "b8109ed0-6d7c-4b32-a1c0-ddabb1d4b72d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol P1 接腳 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.3937,
+                                "y": 0.5334
+                            },
+                            "uuid": "de9610f2-50c1-45e3-82f9-60c6a044bc1b"
+                        },
+                        {
+                            "description": "Symbol C1 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.4699,
+                                "y": 0.5842
+                            },
+                            "uuid": "7bf361ce-9e0a-4641-baee-3fe856b54f5d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Power input 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U2 接腳 1 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.2065,
+                                "y": 0.4572
+                            },
+                            "uuid": "cf9dd38d-ccfa-4115-a6fe-352567f6cf2f"
+                        },
+                        {
+                            "description": "Symbol #PWR03 接腳 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.2065,
+                                "y": 0.4572
+                            },
+                            "uuid": "55f25866-e2c8-4209-a155-896b18406e34"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U2 接腳 2 [SW, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.2065,
+                                "y": 0.4826
+                            },
+                            "uuid": "e9b25965-6305-4aee-868d-f96048fdd7f6"
+                        },
+                        {
+                            "description": "Symbol C4 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.3302
+                            },
+                            "uuid": "c4a58e6a-61bf-4e94-9384-18b87f1d69ee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U2 接腳 3 [VIN, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.2065,
+                                "y": 0.508
+                            },
+                            "uuid": "1fc35fba-76a6-4790-88d8-d5b9b056c57e"
+                        },
+                        {
+                            "description": "Symbol R1 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.2827,
+                                "y": 0.6477
+                            },
+                            "uuid": "119004b3-70fa-4677-9484-1ce8dae71a7d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U2 接腳 6 [VBST, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.4605,
+                                "y": 0.4572
+                            },
+                            "uuid": "186b7553-7d3a-4832-a02b-7d96887ba446"
+                        },
+                        {
+                            "description": "Symbol C4 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.4064
+                            },
+                            "uuid": "4f8503bc-adad-4eb6-8d27-78ff04c7f5ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U2 接腳 5 [EN, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.4605,
+                                "y": 0.4826
+                            },
+                            "uuid": "71c1b73d-e30b-4386-b1d1-4447fe487ccb"
+                        },
+                        {
+                            "description": "Symbol R1 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.3589,
+                                "y": 0.6477
+                            },
+                            "uuid": "c56ad0e0-729c-4732-baf8-d6f5a4cf266a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U2 接腳 4 [VFB, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.4605,
+                                "y": 0.508
+                            },
+                            "uuid": "57ba6eac-c18d-46c8-9d21-c7a0b2e66132"
+                        },
+                        {
+                            "description": "Symbol R2 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.5588
+                            },
+                            "uuid": "a640039b-5c90-4a66-9f2c-816202423397"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U4 接腳 5 [OUT, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.3335,
+                                "y": 1.2319
+                            },
+                            "uuid": "fa1e635b-a47b-45a7-a182-ea08a51649dd"
+                        },
+                        {
+                            "description": "Symbol R9 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.4605,
+                                "y": 1.2319
+                            },
+                            "uuid": "f06ff73f-e032-4921-82ee-73c9e76a2ae8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Power input 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U4 接腳 4 [IN-, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.3335,
+                                "y": 1.2573
+                            },
+                            "uuid": "c272c94e-6609-4c58-8946-355669c42131"
+                        },
+                        {
+                            "description": "Symbol #PWR028 接腳 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.3843,
+                                "y": 1.3081
+                            },
+                            "uuid": "321284fb-5573-4915-a9d8-1803db17bde3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U4 接腳 3 [IN+, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.3335,
+                                "y": 1.2827
+                            },
+                            "uuid": "5d1d7fec-bb40-4ee2-a193-5ebd00ab7b69"
+                        },
+                        {
+                            "description": "Symbol R11 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.4859,
+                                "y": 1.2827
+                            },
+                            "uuid": "63e42325-e8d2-4af1-a7ac-8e071238ec69"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Power input 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U4 接腳 2 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.3335,
+                                "y": 1.3081
+                            },
+                            "uuid": "6d36dd2e-2df8-4375-9ccb-f2a28e1b5400"
+                        },
+                        {
+                            "description": "Symbol #PWR028 接腳 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.3843,
+                                "y": 1.3081
+                            },
+                            "uuid": "321284fb-5573-4915-a9d8-1803db17bde3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U4 接腳 1 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.3335,
+                                "y": 1.3335
+                            },
+                            "uuid": "3811b684-817b-4374-90d1-5f4fadc39dc9"
+                        },
+                        {
+                            "description": "Symbol C21 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.4351,
+                                "y": 1.5113
+                            },
+                            "uuid": "4304558f-e8b4-40c1-8315-2ceb74723698"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Unspecified 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol D1 接腳 2 [C, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 0.9906
+                            },
+                            "uuid": "2c3c418f-76cc-4b3f-9ca5-1b9cc0b0a8a3"
+                        },
+                        {
+                            "description": "Symbol P2 接腳 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.7907,
+                                "y": 1.1557
+                            },
+                            "uuid": "d63596c7-a54b-4cf1-ac4a-89d94b334a30"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Unspecified 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol D1 接腳 1 [A, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.6256,
+                                "y": 1.143
+                            },
+                            "uuid": "ef18931c-7c90-4446-9eeb-697d06c3edc2"
+                        },
+                        {
+                            "description": "Symbol Q1 接腳 2 [D, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 1.1811
+                            },
+                            "uuid": "93b870ea-b2e9-40de-b092-a5e9fda2e582"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol Q1 接腳 1 [G, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.2319
+                            },
+                            "uuid": "918b7fe2-c61b-49f4-8581-bf50f5d4d910"
+                        },
+                        {
+                            "description": "Symbol R9 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 1.2319
+                            },
+                            "uuid": "78fa05d3-8581-4d62-9f37-c4a3d0485514"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U6 接腳 1 [A, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.6477,
+                                "y": 1.905
+                            },
+                            "uuid": "5a2334a1-1137-4fc7-b644-802e6b3647fb"
+                        },
+                        {
+                            "description": "Symbol R15 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.905
+                            },
+                            "uuid": "2e68cd4c-d930-4c11-b2b2-44e89c94838a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Unspecified 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol D1 接腳 3 [A, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.6764,
+                                "y": 1.143
+                            },
+                            "uuid": "58b4f67b-6097-4cbd-9f0c-48325568730b"
+                        },
+                        {
+                            "description": "Symbol Q1 接腳 2 [D, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 1.1811
+                            },
+                            "uuid": "93b870ea-b2e9-40de-b092-a5e9fda2e582"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Bidirectional 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U6 接腳 2 [C, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.6477,
+                                "y": 1.9304
+                            },
+                            "uuid": "9769c884-0522-4a9d-9f1b-9c70e018f0e5"
+                        },
+                        {
+                            "description": "Symbol U1 接腳 32 [PA11, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.7465,
+                                "y": 1.0287
+                            },
+                            "uuid": "4e51a800-4e16-4065-9292-39a7dabf2074"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U6 接腳 6 [MT1, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.8509,
+                                "y": 1.905
+                            },
+                            "uuid": "74791394-7662-4cab-839c-e5fc256f2925"
+                        },
+                        {
+                            "description": "Symbol R16 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.9525,
+                                "y": 2.1336
+                            },
+                            "uuid": "bac7459e-ec48-40fc-bf72-4db80b99fae6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol Q1 接腳 3 [S, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 1.2827
+                            },
+                            "uuid": "3f75518b-27ab-45e0-bc68-961bdb138b2d"
+                        },
+                        {
+                            "description": "Symbol R10 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 1.3335
+                            },
+                            "uuid": "6ac2e38d-545d-48c5-8ac5-8f859267904e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Input 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol P2 接腳 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.7907,
+                                "y": 1.1557
+                            },
+                            "uuid": "d63596c7-a54b-4cf1-ac4a-89d94b334a30"
+                        },
+                        {
+                            "description": "Symbol C24 接腳 1 [1, Input, Line]",
+                            "pos": {
+                                "x": 1.9939,
+                                "y": 0.9906
+                            },
+                            "uuid": "e070c974-dd1d-41ff-b774-7bc17668d3cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U6 接腳 4 [MT2, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.8509,
+                                "y": 1.9558
+                            },
+                            "uuid": "0700767e-e360-4d82-add7-9d4423239b3f"
+                        },
+                        {
+                            "description": "Symbol R14 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 1.9558
+                            },
+                            "uuid": "ca6b8f2b-a5c6-479b-b257-96b09c639574"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Unspecified 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol P2 接腳 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.7907,
+                                "y": 1.1811
+                            },
+                            "uuid": "c4663270-e86d-4867-ba4a-bf6e00cc65b3"
+                        },
+                        {
+                            "description": "Symbol Q1 接腳 2 [D, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 1.1811
+                            },
+                            "uuid": "93b870ea-b2e9-40de-b092-a5e9fda2e582"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Unspecified 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol P3 接腳 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.3429,
+                                "y": 2.1336
+                            },
+                            "uuid": "6f82a545-a888-45f3-8819-58c8e3ec2297"
+                        },
+                        {
+                            "description": "Symbol R12 接腳 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 2.1336
+                            },
+                            "uuid": "e108cc7b-2e2b-4016-8c84-9dbe673c7553"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol R12 接腳 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 2.1336
+                            },
+                            "uuid": "e108cc7b-2e2b-4016-8c84-9dbe673c7553"
+                        },
+                        {
+                            "description": "Symbol R13 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 2.1717
+                            },
+                            "uuid": "0f55a5b1-7099-4bf5-9580-dcf883bd5072"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Unspecified 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol P3 接腳 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.3429,
+                                "y": 2.159
+                            },
+                            "uuid": "25738613-c187-4b14-b0a7-72bd424aeb08"
+                        },
+                        {
+                            "description": "Symbol R12 接腳 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 2.2352
+                            },
+                            "uuid": "e5b246d0-c9e0-484f-a63e-2334736fe44f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Unspecified 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U5 接腳 4 [IN-, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 1.4097
+                            },
+                            "uuid": "a75ec1c0-3c41-4d3b-8a52-1397dcc63804"
+                        },
+                        {
+                            "description": "Symbol U5 接腳 5 [REF, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 1.4351
+                            },
+                            "uuid": "25055d70-c71f-4c4d-9c7b-32d42504f376"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Power input 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U5 接腳 5 [REF, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 1.4351
+                            },
+                            "uuid": "25055d70-c71f-4c4d-9c7b-32d42504f376"
+                        },
+                        {
+                            "description": "Symbol #PWR033 接腳 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 1.5748
+                            },
+                            "uuid": "0f304996-ab8d-4e94-9e89-654d6387be7f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 接腳 1 [T1, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.8382,
+                                "y": 2.2225
+                            },
+                            "uuid": "fd60364a-3030-4540-b5cb-eacd69a72d18"
+                        },
+                        {
+                            "description": "Symbol R16 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.9525,
+                                "y": 2.1336
+                            },
+                            "uuid": "bac7459e-ec48-40fc-bf72-4db80b99fae6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U5 接腳 6 [VS, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 1.4605
+                            },
+                            "uuid": "59b2d7ec-4df2-4b97-b96a-fd93bc690f84"
+                        },
+                        {
+                            "description": "Symbol C23 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 1.4986
+                            },
+                            "uuid": "1f3aec84-6db2-4781-99a4-3ec828857211"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 接腳 3 [G, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 2.2225
+                            },
+                            "uuid": "266ee1c5-e641-4364-9fd5-95b129cd2c4b"
+                        },
+                        {
+                            "description": "Symbol R16 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.9525,
+                                "y": 2.2098
+                            },
+                            "uuid": "3373c1a0-c762-4c62-9185-f02fa16810fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Unspecified 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol P4 接腳 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.3429,
+                                "y": 2.3876
+                            },
+                            "uuid": "7650d3e5-0aad-4dce-ae1e-d2f5723070d1"
+                        },
+                        {
+                            "description": "Symbol R12 接腳 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 2.2352
+                            },
+                            "uuid": "e5b246d0-c9e0-484f-a63e-2334736fe44f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Bidirectional 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U3 接腳 1 [CS#, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.3843,
+                                "y": 1.9939
+                            },
+                            "uuid": "91b775ce-d534-4cd2-9394-05e38f9dab61"
+                        },
+                        {
+                            "description": "Symbol U1 接腳 25 [PB12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.3335
+                            },
+                            "uuid": "4d2d3553-6264-4b01-b5f0-b255d6700050"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol P4 接腳 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.3429,
+                                "y": 2.413
+                            },
+                            "uuid": "6808a5e6-19b5-4246-9f48-981f7dd8bff2"
+                        },
+                        {
+                            "description": "Symbol C26 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 2.3622
+                            },
+                            "uuid": "1633244a-ef89-4b8a-aea7-57279a2e7ba3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Bidirectional 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U3 接腳 2 [SO(IO1), Unspecified, Line]",
+                            "pos": {
+                                "x": 1.3843,
+                                "y": 2.0193
+                            },
+                            "uuid": "4129f83f-d9ea-453c-ba9c-ffb8744f7219"
+                        },
+                        {
+                            "description": "Symbol U1 接腳 27 [SPI2_MISO, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.3843
+                            },
+                            "uuid": "262f6172-6efa-4d20-9b54-74f4e19292c9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U3 接腳 3 [WP#(IO2), Unspecified, Line]",
+                            "pos": {
+                                "x": 1.3843,
+                                "y": 2.0447
+                            },
+                            "uuid": "58f13377-f119-4c5f-81d5-18beff4cf4ba"
+                        },
+                        {
+                            "description": "Symbol R7 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.27,
+                                "y": 2.0447
+                            },
+                            "uuid": "54abb219-3342-4c19-bd90-887f6d5e8423"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Power input 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U3 接腳 4 [VSS, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.3843,
+                                "y": 2.0701
+                            },
+                            "uuid": "45634bdf-8198-4c11-8f2c-aec3c97a755b"
+                        },
+                        {
+                            "description": "Symbol #PWR019 接腳 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 2.1082
+                            },
+                            "uuid": "3cf24258-18ea-4757-b0ae-1ef1a2405572"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U5 接腳 3 [IN+, Unspecified, Line]",
+                            "pos": {
+                                "x": 2.0574,
+                                "y": 1.4097
+                            },
+                            "uuid": "c84ceb7a-4212-4231-b6e9-f7c9c68a3d70"
+                        },
+                        {
+                            "description": "Symbol R10 接腳 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 1.3335
+                            },
+                            "uuid": "6ac2e38d-545d-48c5-8ac5-8f859267904e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Power input 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U5 接腳 2 [GND, Unspecified, Line]",
+                            "pos": {
+                                "x": 2.0574,
+                                "y": 1.4351
+                            },
+                            "uuid": "66dfd19a-53a8-4ec7-ae6e-70314da9e2e9"
+                        },
+                        {
+                            "description": "Symbol #PWR030 接腳 1 [Power input, Line]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 1.4351
+                            },
+                            "uuid": "a31716b2-acf4-4c10-a3e4-f4b810a92174"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Bidirectional 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U5 接腳 1 [OUT, Unspecified, Line]",
+                            "pos": {
+                                "x": 2.0574,
+                                "y": 1.4605
+                            },
+                            "uuid": "79b3f9fe-ea12-4b08-8fab-138c9581908c"
+                        },
+                        {
+                            "description": "Symbol U1 接腳 13 [ADC1_IN3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.7465,
+                                "y": 0.8255
+                            },
+                            "uuid": "add35e9d-9d34-4d77-a156-2ec2a9eadca5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 接腳 2 [T2, Unspecified, Line]",
+                            "pos": {
+                                "x": 0.8382,
+                                "y": 2.4003
+                            },
+                            "uuid": "94648ab1-f2b2-44f9-a1bc-433b39ec636f"
+                        },
+                        {
+                            "description": "Symbol C26 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 2.3622
+                            },
+                            "uuid": "1633244a-ef89-4b8a-aea7-57279a2e7ba3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U3 接腳 8 [VCC, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.7907,
+                                "y": 1.9939
+                            },
+                            "uuid": "fe4c4bf5-bd9f-46d8-9a12-a906a36a74c0"
+                        },
+                        {
+                            "description": "Symbol C16 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 1.9939
+                            },
+                            "uuid": "37086f50-ee0b-4697-be87-f12383cc04ba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Passive 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U3 接腳 7 [HOLD#(IO3), Unspecified, Line]",
+                            "pos": {
+                                "x": 1.7907,
+                                "y": 2.0193
+                            },
+                            "uuid": "691bc26a-22c4-4eb9-90db-b61b0a15e167"
+                        },
+                        {
+                            "description": "Symbol R8 接腳 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 2.0193
+                            },
+                            "uuid": "c903539a-04fb-460d-b12a-ed8930d47cf9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Bidirectional 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U3 接腳 6 [SCLK, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.7907,
+                                "y": 2.0447
+                            },
+                            "uuid": "5c548c12-a837-49ea-a752-fbcf5a2f38f8"
+                        },
+                        {
+                            "description": "Symbol U1 接腳 26 [SPI2_SCK, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.3589
+                            },
+                            "uuid": "ec179199-d359-42b9-b98c-638cc0079765"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "類型為 Unspecified 和 Bidirectional 的接腳已連接",
+                    "items": [
+                        {
+                            "description": "Symbol U3 接腳 5 [SI(IO0), Unspecified, Line]",
+                            "pos": {
+                                "x": 1.7907,
+                                "y": 2.0701
+                            },
+                            "uuid": "f9eb3ca2-9929-4653-bec1-919615cc0cf8"
+                        },
+                        {
+                            "description": "Symbol U1 接腳 28 [SPI2_MOSI, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.3909,
+                                "y": 1.4097
+                            },
+                            "uuid": "158ccb57-d479-475e-9867-0be8813c66ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "未連接的線路端點",
+                    "items": [
+                        {
+                            "description": "水平線, 長度 0.1143 mm",
+                            "pos": {
+                                "x": 3.2766,
+                                "y": 0.9271
+                            },
+                            "uuid": "f32021df-ab16-4bc0-8808-2711615cd0a8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                }
+            ]
+        }
+    ],
+    "source": "hot-air-reflow.kicad_sch"
+}

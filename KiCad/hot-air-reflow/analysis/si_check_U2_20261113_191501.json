@@ -1,0 +1,607 @@
+{
+  "generated_at": "2026-11-13T11:15:01.172644+00:00",
+  "ic_reference": "U2",
+  "pcb_file": "E:\\hot-air-reflow\\KiCad\\hot-air-reflow\\hot-air-reflow.kicad_pcb",
+  "sw_net": "Net-(U2-SW)",
+  "fb_net": "Net-(U2-VFB)",
+  "vin_net": null,
+  "switch_alias": "SW",
+  "input_geometry": {
+    "spacing_mm": 1.2566,
+    "coupled_length_mm": 5.0,
+    "dielectric_height_mm": 1.53,
+    "epsilon_r": 4.5,
+    "nearest_sw_segment": {
+      "start": [
+        79.565,
+        108.035
+      ],
+      "end": [
+        78.67642135623731,
+        108.92357864376268
+      ],
+      "width_mm": 0.9,
+      "kind": "pad",
+      "footprint": "C4",
+      "pad": "1",
+      "size_mm": [
+        0.9,
+        0.95
+      ]
+    },
+    "nearest_fb_segment": {
+      "start": [
+        80.722,
+        111.252
+      ],
+      "end": [
+        75.39,
+        105.92
+      ],
+      "width_mm": 0.4,
+      "length_mm": 7.5406,
+      "kind": "segment"
+    },
+    "sw_fb_source": "primary_edge:pad",
+    "sw_fb_shield": {
+      "source": "toolchain",
+      "ic_reference": "U2",
+      "signal_layer": "F.Cu",
+      "inner_ref_layer": "B.Cu",
+      "gap_length_mm": 1.2566,
+      "gap_ends_mm": [
+        [
+          79.565,
+          108.035
+        ],
+        [
+          78.67642135623731,
+          108.92357864376268
+        ]
+      ],
+      "same_layer_blocks_line_of_sight": false,
+      "same_layer_shield_net": null,
+      "same_layer_shield_kind": "none",
+      "same_layer_crossing_width_mm": 0.0,
+      "same_layer_shield_width_mm": null,
+      "distance_sw_to_shield_mm": null,
+      "distance_fb_to_shield_mm": null,
+      "nearest_shield_via_mm": 2.622,
+      "nearest_shield_via_net": "GND",
+      "inner_ref_gap_coverage_pct": {
+        "GND": 100.0
+      },
+      "coupling_reduction_factor": 1.0,
+      "si_path_id": "nearest_sw_copper",
+      "pour_path": null,
+      "notes": "No F.Cu GNDA/AGND/GND copper crosses the shortest SW–FB path (1.257 mm). Inner-layer analog ground under FB is a return plane, not a coplanar guard. B.Cu coverage along the shortest gap: GND 100%."
+    },
+    "leftover_copper": {
+      "source": "toolchain",
+      "ic_reference": "U2",
+      "layer": "F.Cu",
+      "contained_frac_threshold": 0.85,
+      "short_stub_mm": 0.12,
+      "sw": {
+        "net": "Net-(U2-SW)",
+        "layer": "F.Cu",
+        "cover_area_mm2": 11.8231,
+        "segment_count": 20,
+        "residual_count": 16,
+        "functional_count": 4,
+        "residual_length_mm": 4.4274,
+        "functional_length_mm": 1.9239,
+        "residual": [
+          {
+            "class": "residual_stub",
+            "contained_frac": 0.0,
+            "length_mm": 0.0348,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "segment",
+            "start": [
+              81.21,
+              104.77
+            ],
+            "end": [
+              81.244776,
+              104.770544
+            ],
+            "uuid": "16389930-6035-4339-aa42-8d9d5a8009ea"
+          },
+          {
+            "class": "residual_in_pad_or_pour",
+            "contained_frac": 0.997,
+            "length_mm": 1.8641,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "segment",
+            "start": [
+              81.561902,
+              104.901902
+            ],
+            "end": [
+              82.88,
+              106.22
+            ],
+            "uuid": "a2fcb727-f074-424f-9400-56a77481f9f9"
+          },
+          {
+            "class": "residual_in_pad_or_pour",
+            "contained_frac": 1.0,
+            "length_mm": 0.37,
+            "width_mm": 0.2,
+            "layer": "F.Cu",
+            "kind": "segment",
+            "start": [
+              82.618338,
+              106.481662
+            ],
+            "end": [
+              82.88,
+              106.22
+            ],
+            "uuid": "d57c45e1-caa5-46e8-bbb5-d64d5389fa4f"
+          },
+          {
+            "class": "residual_stub",
+            "contained_frac": 0.0,
+            "length_mm": 0.044,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.244776,
+              104.770544
+            ],
+            "end": [
+              81.28873509003523,
+              104.77270370165589
+            ],
+            "uuid": "cd52189f-4783-42fd-a0d7-b70454f62b3b"
+          },
+          {
+            "class": "residual_stub",
+            "contained_frac": 0.0,
+            "length_mm": 0.044,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.28873509003523,
+              104.77270370165589
+            ],
+            "end": [
+              81.33227082215643,
+              104.7791617150222
+            ],
+            "uuid": "cd52189f-4783-42fd-a0d7-b70454f62b3b"
+          },
+          {
+            "class": "residual_stub",
+            "contained_frac": 0.148,
+            "length_mm": 0.044,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.33227082215643,
+              104.7791617150222
+            ],
+            "end": [
+              81.3749639299397,
+              104.78985584686049
+            ],
+            "uuid": "cd52189f-4783-42fd-a0d7-b70454f62b3b"
+          },
+          {
+            "class": "residual_stub",
+            "contained_frac": 0.454,
+            "length_mm": 0.044,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.3749639299397,
+              104.78985584686049
+            ],
+            "end": [
+              81.416403,
+              104.804683
+            ],
+            "uuid": "cd52189f-4783-42fd-a0d7-b70454f62b3b"
+          },
+          {
+            "class": "residual_stub",
+            "contained_frac": 0.622,
+            "length_mm": 0.044,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.416403,
+              104.804683
+            ],
+            "end": [
+              81.45618974038887,
+              104.82350070728916
+            ],
+            "uuid": "cd52189f-4783-42fd-a0d7-b70454f62b3b"
+          },
+          {
+            "class": "residual_stub",
+            "contained_frac": 0.727,
+            "length_mm": 0.044,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.45618974038887,
+              104.82350070728916
+            ],
+            "end": [
+              81.49394020617909,
+              104.8461274224858
+            ],
+            "uuid": "cd52189f-4783-42fd-a0d7-b70454f62b3b"
+          },
+          {
+            "class": "residual_stub",
+            "contained_frac": 0.798,
+            "length_mm": 0.044,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.49394020617909,
+              104.8461274224858
+            ],
+            "end": [
+              81.5292911071324,
+              104.87234534974479
+            ],
+            "uuid": "cd52189f-4783-42fd-a0d7-b70454f62b3b"
+          },
+          {
+            "class": "residual_stub",
+            "contained_frac": 0.849,
+            "length_mm": 0.044,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.5292911071324,
+              104.87234534974479
+            ],
+            "end": [
+              81.561902,
+              104.901902
+            ],
+            "uuid": "cd52189f-4783-42fd-a0d7-b70454f62b3b"
+          },
+          {
+            "class": "residual_in_pad_or_pour",
+            "contained_frac": 1.0,
+            "length_mm": 0.3613,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              80.015,
+              107.56
+            ],
+            "end": [
+              80.37586733064501,
+              107.54227162572776
+            ],
+            "uuid": "f1662712-a650-4f53-8289-0282992b63ff"
+          },
+          {
+            "class": "residual_in_pad_or_pour",
+            "contained_frac": 0.96,
+            "length_mm": 0.3613,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.423916,
+              107.279749
+            ],
+            "end": [
+              81.75052993281534,
+              107.12527213406139
+            ],
+            "uuid": "f1662712-a650-4f53-8289-0282992b63ff"
+          },
+          {
+            "class": "residual_in_pad_or_pour",
+            "contained_frac": 1.0,
+            "length_mm": 0.3613,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.75052993281534,
+              107.12527213406139
+            ],
+            "end": [
+              82.06042947217003,
+              106.93952552954617
+            ],
+            "uuid": "f1662712-a650-4f53-8289-0282992b63ff"
+          },
+          {
+            "class": "residual_in_pad_or_pour",
+            "contained_frac": 1.0,
+            "length_mm": 0.3613,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              82.06042947217003,
+              106.93952552954617
+            ],
+            "end": [
+              82.35063042451597,
+              106.72429789925977
+            ],
+            "uuid": "f1662712-a650-4f53-8289-0282992b63ff"
+          },
+          {
+            "class": "residual_in_pad_or_pour",
+            "contained_frac": 1.0,
+            "length_mm": 0.3613,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              82.35063042451597,
+              106.72429789925977
+            ],
+            "end": [
+              82.618338,
+              106.481662
+            ],
+            "uuid": "f1662712-a650-4f53-8289-0282992b63ff"
+          }
+        ],
+        "functional": [
+          {
+            "class": "functional",
+            "contained_frac": 0.638,
+            "length_mm": 0.84,
+            "width_mm": 0.6,
+            "layer": "F.Cu",
+            "kind": "segment",
+            "start": [
+              80.37,
+              104.77
+            ],
+            "end": [
+              81.21,
+              104.77
+            ],
+            "uuid": "56b9569a-1cbe-4641-99d5-0eba217c0f9a"
+          },
+          {
+            "class": "functional",
+            "contained_frac": 0.249,
+            "length_mm": 0.3613,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              80.37586733064501,
+              107.54227162572776
+            ],
+            "end": [
+              80.73325930559832,
+              107.48925745950635
+            ],
+            "uuid": "f1662712-a650-4f53-8289-0282992b63ff"
+          },
+          {
+            "class": "functional",
+            "contained_frac": 0.0,
+            "length_mm": 0.3613,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              80.73325930559832,
+              107.48925745950635
+            ],
+            "end": [
+              81.08373404964645,
+              107.40146805601374
+            ],
+            "uuid": "f1662712-a650-4f53-8289-0282992b63ff"
+          },
+          {
+            "class": "functional",
+            "contained_frac": 0.081,
+            "length_mm": 0.3613,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "arc",
+            "start": [
+              81.08373404964645,
+              107.40146805601374
+            ],
+            "end": [
+              81.423916,
+              107.279749
+            ],
+            "uuid": "f1662712-a650-4f53-8289-0282992b63ff"
+          }
+        ]
+      },
+      "fb": {
+        "net": "Net-(U2-VFB)",
+        "layer": "F.Cu",
+        "cover_area_mm2": 2.1631,
+        "segment_count": 6,
+        "residual_count": 0,
+        "functional_count": 6,
+        "residual_length_mm": 0,
+        "functional_length_mm": 23.0937,
+        "residual": [],
+        "functional": [
+          {
+            "class": "functional",
+            "contained_frac": 0.0,
+            "length_mm": 7.5406,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "segment",
+            "start": [
+              80.722,
+              111.252
+            ],
+            "end": [
+              75.39,
+              105.92
+            ],
+            "uuid": "5f2508f4-b919-49e8-8d65-85cc6f0e891a"
+          },
+          {
+            "class": "functional",
+            "contained_frac": 0.039,
+            "length_mm": 10.147,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "segment",
+            "start": [
+              90.869,
+              111.252
+            ],
+            "end": [
+              80.722,
+              111.252
+            ],
+            "uuid": "64f33787-3de2-4d61-9a6e-893307b4c79e"
+          },
+          {
+            "class": "functional",
+            "contained_frac": 0.381,
+            "length_mm": 1.43,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "segment",
+            "start": [
+              76.24,
+              103.82
+            ],
+            "end": [
+              77.67,
+              103.82
+            ],
+            "uuid": "7e025447-1cf6-4a69-91e0-67e59504e28c"
+          },
+          {
+            "class": "functional",
+            "contained_frac": 0.0,
+            "length_mm": 1.25,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "segment",
+            "start": [
+              75.39,
+              105.92
+            ],
+            "end": [
+              75.39,
+              104.67
+            ],
+            "uuid": "94832701-05b2-4b9c-8ebf-d259a6a908ff"
+          },
+          {
+            "class": "functional",
+            "contained_frac": 0.623,
+            "length_mm": 1.524,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "segment",
+            "start": [
+              90.869,
+              109.728
+            ],
+            "end": [
+              90.869,
+              111.252
+            ],
+            "uuid": "ae43a66d-ecb3-41f2-9cee-3e44d06b78ec"
+          },
+          {
+            "class": "functional",
+            "contained_frac": 0.0,
+            "length_mm": 1.2021,
+            "width_mm": 0.4,
+            "layer": "F.Cu",
+            "kind": "segment",
+            "start": [
+              75.39,
+              104.67
+            ],
+            "end": [
+              76.24,
+              103.82
+            ],
+            "uuid": "b5d0b867-ff86-4d79-90a2-4304bd015c66"
+          }
+        ]
+      },
+      "residual_trace_count": 16,
+      "notes": "Excluded 16 SW + 0 FB leftover trace(s) inside pads/pour or shorter than 0.12 mm from SI geometry. Kept 4 SW functional trace(s) that extend the copper outline.",
+      "leftover_would_have_driven_si": true,
+      "legacy_centerline_distance_mm": 2.1107,
+      "legacy_centerline_source": "segments",
+      "pour_only_distance_mm": 2.0593
+    },
+    "note": "Spacing is edge-to-edge on primary SW copper (pads + pour + functional traces). Leftover tracks inside pads/pours and sub-0.12 mm stubs are excluded so SI does not use residual centerlines. coupled_length_mm is a conservative proxy (FB segment vs zone extent, capped 5 mm)."
+  },
+  "buck_waveform_analytical": {
+    "duty_cycle": 0.2083,
+    "period_s": 2e-06,
+    "t_on_s": 4.1666666666666667e-07,
+    "i_ripple_pp_a": 2.399,
+    "i_peak_a": 3.1995,
+    "sw_v_low_v": 0.0,
+    "sw_v_high_v": 24.0,
+    "sw_rise_time_s_assumed": 5.0000000000000004e-08,
+    "sw_fall_time_s_assumed": 5.0000000000000004e-08,
+    "dv_dt_v_per_s": 480000000.0,
+    "note": "Ideal square wave with datasheet tON(MIN) as edge-time placeholder; replace with measured rise/fall or EVM data for accuracy."
+  },
+  "analytical": {
+    "source": "toolchain",
+    "method": "analytical_proximity_heuristic",
+    "ic_reference": "U2",
+    "net_name": "Net-(U2-VFB)",
+    "aggressor_net": "Net-(U2-SW)",
+    "spacing_mm": 1.2566,
+    "coupled_length_mm": 5.0,
+    "dielectric_height_mm": 1.53,
+    "spacing_to_height_ratio": 0.82,
+    "kb_geom_proxy": 0.597177,
+    "shield_remaining_factor": 1.0,
+    "one_way_delay_s": 3.175435581614893e-11,
+    "rise_time_s": 5.0000000000000004e-08,
+    "saturated_regime": false,
+    "headline_metric": "18.2045 mV induced (est.)",
+    "induced_voltage_estimate_v": 0.018204451053071315,
+    "induced_voltage_estimate_mv": 18.2045,
+    "status": "warn",
+    "thresholds_mv": {
+      "pass_max": 5.0,
+      "warn_max": 30.0
+    },
+    "limitations": [
+      "kb_geom_proxy is a geometric heuristic (monotonic in spacing/height), NOT a solved mutual-C/L ratio from a field solver.",
+      "Assumes straight parallel coupled-line geometry; actual routing may be non-parallel (usually reduces real coupling vs. this estimate).",
+      "Use si_sim/openems_coupled_lines.py (full-wave) for a higher-confidence number before signing off a marginal (warn/fail) result."
+    ]
+  },
+  "full_wave": null,
+  "pcb_resolution": "explicit --pcb"
+}

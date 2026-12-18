@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-11-13T09:50:35.938070+00:00",
+  "pcb_file": "E:\\hot-air-reflow\\KiCad\\hot-air-reflow\\hot-air-reflow.kicad_pcb",
+  "pcb_resolution": "only .kicad_pcb in the project",
+  "region_input": "66.5,92.5,144.204,158.55",
+  "region_mode": "rect",
+  "layers_filter": null,
+  "board_model": "E:\\hot-air-reflow\\KiCad\\hot-air-reflow\\analysis\\board_model.json",
+  "region_report": "E:\\hot-air-reflow\\KiCad\\hot-air-reflow\\analysis\\region_20261113_175034.json",
+  "schematic_dir": null,
+  "note": "User should Save in KiCad before running. Reports are read-only."
+}

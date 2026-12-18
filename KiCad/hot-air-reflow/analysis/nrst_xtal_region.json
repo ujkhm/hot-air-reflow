@@ -1,0 +1,6024 @@
+{
+  "generated_at": "2026-10-25T14:54:27.058984+00:00",
+  "pcb_file": "E:\\hot-air-reflow\\KiCad\\hot-air-reflow\\hot-air-reflow.kicad_pcb",
+  "pcb_mtime": "2026-10-25T22:47:03",
+  "region_mm": {
+    "x1": 86.15,
+    "y1": 99.76,
+    "x2": 112.87,
+    "y2": 119.95
+  },
+  "board": {
+    "thickness_mm": 1.6,
+    "copper_layers": [
+      "F.Cu",
+      "B.Cu"
+    ],
+    "stackup_in_file": [],
+    "assumed_h_mm": 1.6,
+    "assumed_er": 4.5,
+    "reference_nets": [
+      "GND"
+    ]
+  },
+  "zones": [
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "priority": 2,
+      "fill": true,
+      "filled_islands": [
+        {
+          "layer": "F.Cu",
+          "area_mm2": 3.01,
+          "area_in_region_mm2": 0.0,
+          "bbox": {
+            "min_x": 78.11,
+            "max_x": 79.889,
+            "min_y": 127.651,
+            "max_y": 129.369
+          }
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "priority": 2,
+      "fill": true,
+      "filled_islands": [
+        {
+          "layer": "F.Cu",
+          "area_mm2": 3.01,
+          "area_in_region_mm2": 0.0,
+          "bbox": {
+            "min_x": 92.02,
+            "max_x": 93.799,
+            "min_y": 130.331,
+            "max_y": 132.049
+          }
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "priority": 2,
+      "fill": true,
+      "filled_islands": [
+        {
+          "layer": "F.Cu",
+          "area_mm2": 3.01,
+          "area_in_region_mm2": 0.0,
+          "bbox": {
+            "min_x": 89.71,
+            "max_x": 91.489,
+            "min_y": 130.236,
+            "max_y": 131.954
+          }
+        }
+      ]
+    },
+    {
+      "net": "Net-(U2-VIN)",
+      "layers": [
+        "F.Cu"
+      ],
+      "priority": 3,
+      "fill": true,
+      "filled_islands": [
+        {
+          "layer": "F.Cu",
+          "area_mm2": 27.58,
+          "area_in_region_mm2": 0.0,
+          "bbox": {
+            "min_x": 69.42,
+            "max_x": 80.16,
+            "min_y": 130.11,
+            "max_y": 136.05
+          }
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "priority": 0,
+      "fill": true,
+      "filled_islands": [
+        {
+          "layer": "F.Cu",
+          "area_mm2": 1.58,
+          "area_in_region_mm2": 0.0,
+          "bbox": {
+            "min_x": 78.14,
+            "max_x": 80.144,
+            "min_y": 135.04,
+            "max_y": 136.32
+          }
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "priority": 2,
+      "fill": true,
+      "filled_islands": [
+        {
+          "layer": "F.Cu",
+          "area_mm2": 3.01,
+          "area_in_region_mm2": 0.0,
+          "bbox": {
+            "min_x": 75.8,
+            "max_x": 77.579,
+            "min_y": 127.581,
+            "max_y": 129.299
+          }
+        }
+      ]
+    },
+    {
+      "net": "+3V3",
+      "layers": [
+        "F.Cu"
+      ],
+      "priority": 1,
+      "fill": true,
+      "filled_islands": [
+        {
+          "layer": "F.Cu",
+          "area_mm2": 17.59,
+          "area_in_region_mm2": 0.0,
+          "bbox": {
+            "min_x": 88.311,
+            "max_x": 93.869,
+            "min_y": 134.93,
+            "max_y": 138.129
+          }
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "priority": 4,
+      "fill": true,
+      "filled_islands": [
+        {
+          "layer": "B.Cu",
+          "area_mm2": 3055.66,
+          "area_in_region_mm2": 530.24,
+          "bbox": {
+            "min_x": 67.001,
+            "max_x": 130.75,
+            "min_y": 93.001,
+            "max_y": 142.0
+          }
+        }
+      ]
+    }
+  ],
+  "footprints_in_region": [
+    {
+      "reference": "C11",
+      "value": "100nF/25V",
+      "at": [
+        99.422,
+        104.733
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            98.647,
+            104.733
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            0.9,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            100.198,
+            104.733
+          ],
+          "net": "GND",
+          "size": [
+            0.9,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "STM32F103C8Tx",
+      "at": [
+        102.99,
+        111.373
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            98.828,
+            108.623
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            98.828,
+            109.123
+          ],
+          "net": "unconnected-(U1-PC13-Pad2)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "3",
+          "at": [
+            98.828,
+            109.623
+          ],
+          "net": "unconnected-(U1-PC14-Pad3)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "4",
+          "at": [
+            98.828,
+            110.123
+          ],
+          "net": "unconnected-(U1-PC15-Pad4)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "5",
+          "at": [
+            98.828,
+            110.623
+          ],
+          "net": "Net-(U1-PD0)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "6",
+          "at": [
+            98.828,
+            111.123
+          ],
+          "net": "Net-(U1-PD1)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "7",
+          "at": [
+            98.828,
+            111.623
+          ],
+          "net": "Net-(U1-NRST)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "8",
+          "at": [
+            98.828,
+            112.123
+          ],
+          "net": "GND",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "9",
+          "at": [
+            98.828,
+            112.623
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "10",
+          "at": [
+            98.828,
+            113.123
+          ],
+          "net": "unconnected-(U1-PA0-Pad10)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "11",
+          "at": [
+            98.828,
+            113.623
+          ],
+          "net": "unconnected-(U1-PA1-Pad11)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "12",
+          "at": [
+            98.828,
+            114.123
+          ],
+          "net": "unconnected-(U1-PA2-Pad12)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "13",
+          "at": [
+            100.24,
+            115.535
+          ],
+          "net": "unconnected-(U1-PA3-Pad13)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "14",
+          "at": [
+            100.74,
+            115.535
+          ],
+          "net": "unconnected-(U1-PA4-Pad14)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "15",
+          "at": [
+            101.24,
+            115.535
+          ],
+          "net": "unconnected-(U1-PA5-Pad15)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "16",
+          "at": [
+            101.74,
+            115.535
+          ],
+          "net": "unconnected-(U1-PA6-Pad16)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "17",
+          "at": [
+            102.24,
+            115.535
+          ],
+          "net": "unconnected-(U1-PA7-Pad17)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "18",
+          "at": [
+            102.74,
+            115.535
+          ],
+          "net": "unconnected-(U1-PB0-Pad18)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "19",
+          "at": [
+            103.24,
+            115.535
+          ],
+          "net": "unconnected-(U1-PB1-Pad19)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "20",
+          "at": [
+            103.74,
+            115.535
+          ],
+          "net": "unconnected-(U1-PB2-Pad20)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "21",
+          "at": [
+            104.24,
+            115.535
+          ],
+          "net": "unconnected-(U1-PB10-Pad21)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "22",
+          "at": [
+            104.74,
+            115.535
+          ],
+          "net": "unconnected-(U1-PB11-Pad22)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "23",
+          "at": [
+            105.24,
+            115.535
+          ],
+          "net": "GND",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "24",
+          "at": [
+            105.74,
+            115.535
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "25",
+          "at": [
+            107.152,
+            114.123
+          ],
+          "net": "unconnected-(U1-PB12-Pad25)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "26",
+          "at": [
+            107.152,
+            113.623
+          ],
+          "net": "unconnected-(U1-PB13-Pad26)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "27",
+          "at": [
+            107.152,
+            113.123
+          ],
+          "net": "unconnected-(U1-PB14-Pad27)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "28",
+          "at": [
+            107.152,
+            112.623
+          ],
+          "net": "unconnected-(U1-PB15-Pad28)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "29",
+          "at": [
+            107.152,
+            112.123
+          ],
+          "net": "unconnected-(U1-PA8-Pad29)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "30",
+          "at": [
+            107.152,
+            111.623
+          ],
+          "net": "unconnected-(U1-PA9-Pad30)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "31",
+          "at": [
+            107.152,
+            111.123
+          ],
+          "net": "unconnected-(U1-PA10-Pad31)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "32",
+          "at": [
+            107.152,
+            110.623
+          ],
+          "net": "unconnected-(U1-PA11-Pad32)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "33",
+          "at": [
+            107.152,
+            110.123
+          ],
+          "net": "unconnected-(U1-PA12-Pad33)",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "34",
+          "at": [
+            107.152,
+            109.623
+          ],
+          "net": "/SWDIO",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "35",
+          "at": [
+            107.152,
+            109.123
+          ],
+          "net": "GND",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "36",
+          "at": [
+            107.152,
+            108.623
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            1.475,
+            0.3
+          ]
+        },
+        {
+          "pad": "37",
+          "at": [
+            105.74,
+            107.21
+          ],
+          "net": "/SWCLK",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "38",
+          "at": [
+            105.24,
+            107.21
+          ],
+          "net": "unconnected-(U1-PA15-Pad38)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "39",
+          "at": [
+            104.74,
+            107.21
+          ],
+          "net": "unconnected-(U1-PB3-Pad39)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "40",
+          "at": [
+            104.24,
+            107.21
+          ],
+          "net": "unconnected-(U1-PB4-Pad40)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "41",
+          "at": [
+            103.74,
+            107.21
+          ],
+          "net": "unconnected-(U1-PB5-Pad41)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "42",
+          "at": [
+            103.24,
+            107.21
+          ],
+          "net": "unconnected-(U1-PB6-Pad42)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "43",
+          "at": [
+            102.74,
+            107.21
+          ],
+          "net": "unconnected-(U1-PB7-Pad43)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "44",
+          "at": [
+            102.24,
+            107.21
+          ],
+          "net": "Net-(U1-BOOT0)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "45",
+          "at": [
+            101.74,
+            107.21
+          ],
+          "net": "unconnected-(U1-PB8-Pad45)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "46",
+          "at": [
+            101.24,
+            107.21
+          ],
+          "net": "unconnected-(U1-PB9-Pad46)",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "47",
+          "at": [
+            100.74,
+            107.21
+          ],
+          "net": "GND",
+          "size": [
+            0.3,
+            1.475
+          ]
+        },
+        {
+          "pad": "48",
+          "at": [
+            100.24,
+            107.21
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            0.3,
+            1.475
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C13",
+      "value": "100nF/25V",
+      "at": [
+        106.243,
+        117.722
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            107.018,
+            117.722
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            0.9,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            105.468,
+            117.722
+          ],
+          "net": "GND",
+          "size": [
+            0.9,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "10K",
+      "at": [
+        102.34,
+        103.86
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            102.34,
+            104.685
+          ],
+          "net": "GND",
+          "size": [
+            0.8,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            102.34,
+            103.035
+          ],
+          "net": "Net-(U1-BOOT0)",
+          "size": [
+            0.8,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C14",
+      "value": "100nF/25V",
+      "at": [
+        93.752,
+        114.397
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            93.752,
+            115.172
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            0.9,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            93.752,
+            113.622
+          ],
+          "net": "GND",
+          "size": [
+            0.9,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C8",
+      "value": "15uF/50V",
+      "at": [
+        90.522,
+        111.062
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            90.522,
+            110.287
+          ],
+          "net": "Net-(U1-PD1)",
+          "size": [
+            0.9,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            90.522,
+            111.838
+          ],
+          "net": "GND",
+          "size": [
+            0.9,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C10",
+      "value": "100nF/25V",
+      "at": [
+        97.793,
+        106.642
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            98.568,
+            106.642
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            0.9,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            97.017,
+            106.642
+          ],
+          "net": "GND",
+          "size": [
+            0.9,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C12",
+      "value": "100nF/25V",
+      "at": [
+        109.353,
+        108.073
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            109.353,
+            108.848
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            0.9,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            109.353,
+            107.297
+          ],
+          "net": "GND",
+          "size": [
+            0.9,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "TP1",
+      "value": "NRST",
+      "at": [
+        90.49,
+        115.9
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            90.49,
+            115.9
+          ],
+          "net": "Net-(U1-NRST)",
+          "size": [
+            1.5,
+            1.5
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "Y1",
+      "value": "8Mhz/12pF",
+      "at": [
+        93.892,
+        111.032
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            94.992,
+            110.183
+          ],
+          "net": "Net-(U1-PD0)",
+          "size": [
+            1.4,
+            1.2
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            92.793,
+            110.183
+          ],
+          "net": "GND",
+          "size": [
+            1.4,
+            1.2
+          ]
+        },
+        {
+          "pad": "3",
+          "at": [
+            92.793,
+            111.882
+          ],
+          "net": "Net-(U1-PD1)",
+          "size": [
+            1.4,
+            1.2
+          ]
+        },
+        {
+          "pad": "4",
+          "at": [
+            94.992,
+            111.882
+          ],
+          "net": "GND",
+          "size": [
+            1.4,
+            1.2
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C9",
+      "value": "15uF/50V",
+      "at": [
+        94.082,
+        108.172
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            94.858,
+            108.172
+          ],
+          "net": "Net-(U1-PD0)",
+          "size": [
+            0.9,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            93.307,
+            108.172
+          ],
+          "net": "GND",
+          "size": [
+            0.9,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C15",
+      "value": "1uF/25V",
+      "at": [
+        95.213,
+        114.392
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            95.213,
+            115.168
+          ],
+          "net": "/DBG_3.3V",
+          "size": [
+            0.9,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            95.213,
+            113.617
+          ],
+          "net": "GND",
+          "size": [
+            0.9,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "reference": "C7",
+      "value": "100nF/25V",
+      "at": [
+        97.002,
+        112.612
+      ],
+      "pads_in_region": [
+        {
+          "pad": "1",
+          "at": [
+            97.002,
+            111.837
+          ],
+          "net": "GND",
+          "size": [
+            0.9,
+            0.95
+          ]
+        },
+        {
+          "pad": "2",
+          "at": [
+            97.002,
+            113.388
+          ],
+          "net": "Net-(U1-NRST)",
+          "size": [
+            0.9,
+            0.95
+          ]
+        }
+      ]
+    }
+  ],
+  "return_paths": [
+    {
+      "net": "/DBG_3.3V",
+      "length_mm": 15.794,
+      "weighted_primary_pct": 82.7,
+      "weighted_coplanar_pct": 0.0,
+      "worst_status": "fail",
+      "worst_segment": {
+        "layer": "F.Cu",
+        "length_mm": 0.6521,
+        "width_mm": 0.3,
+        "start": [
+          95.674,
+          113.156
+        ],
+        "end": [
+          95.213,
+          113.618
+        ],
+        "primary_ref": "B.Cu",
+        "coplanar_ref": "F.Cu",
+        "primary_pct": 0.0,
+        "coplanar_pct": 0.0,
+        "dominant": "GND",
+        "by_net": {
+          "GND": 0.0
+        },
+        "status": "fail",
+        "notes": "Primary ref plane 0% covered (GND)"
+      },
+      "segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.9988,
+          "width_mm": 0.3,
+          "start": [
+            108.646,
+            108.004
+          ],
+          "end": [
+            109.353,
+            107.297
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0179,
+          "width_mm": 0.3,
+          "start": [
+            106.162,
+            116.672
+          ],
+          "end": [
+            106.175,
+            116.686
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.9977,
+          "width_mm": 0.3,
+          "start": [
+            106.175,
+            116.686
+          ],
+          "end": [
+            106.88,
+            117.391
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.6521,
+          "width_mm": 0.3,
+          "start": [
+            95.674,
+            113.156
+          ],
+          "end": [
+            95.213,
+            113.618
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0539,
+          "width_mm": 0.3,
+          "start": [
+            105.74,
+            115.535
+          ],
+          "end": [
+            105.74,
+            115.589
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.3671,
+          "width_mm": 0.3,
+          "start": [
+            99.614,
+            105.699
+          ],
+          "end": [
+            98.647,
+            104.733
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.3523,
+          "width_mm": 0.2,
+          "start": [
+            98.828,
+            108.623
+          ],
+          "end": [
+            98.828,
+            107.27
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.865,
+          "width_mm": 0.3,
+          "start": [
+            98.828,
+            112.623
+          ],
+          "end": [
+            96.963,
+            112.623
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0648,
+          "width_mm": 0.3,
+          "start": [
+            105.74,
+            115.589
+          ],
+          "end": [
+            105.74,
+            115.654
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.4479,
+          "width_mm": 0.3,
+          "start": [
+            93.752,
+            113.623
+          ],
+          "end": [
+            95.2,
+            113.623
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.046,
+          "width_mm": 0.3,
+          "start": [
+            106.88,
+            117.391
+          ],
+          "end": [
+            106.911,
+            117.425
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.046,
+          "width_mm": 0.3,
+          "start": [
+            106.911,
+            117.425
+          ],
+          "end": [
+            106.938,
+            117.462
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.046,
+          "width_mm": 0.3,
+          "start": [
+            106.938,
+            117.462
+          ],
+          "end": [
+            106.962,
+            117.502
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.046,
+          "width_mm": 0.3,
+          "start": [
+            106.962,
+            117.502
+          ],
+          "end": [
+            106.982,
+            117.543
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.046,
+          "width_mm": 0.3,
+          "start": [
+            106.982,
+            117.543
+          ],
+          "end": [
+            106.997,
+            117.586
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.046,
+          "width_mm": 0.3,
+          "start": [
+            106.997,
+            117.586
+          ],
+          "end": [
+            107.008,
+            117.631
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.046,
+          "width_mm": 0.3,
+          "start": [
+            107.008,
+            117.631
+          ],
+          "end": [
+            107.015,
+            117.677
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.046,
+          "width_mm": 0.3,
+          "start": [
+            107.015,
+            117.677
+          ],
+          "end": [
+            107.017,
+            117.722
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0871,
+          "width_mm": 0.2,
+          "start": [
+            98.828,
+            107.27
+          ],
+          "end": [
+            98.823,
+            107.183
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0871,
+          "width_mm": 0.2,
+          "start": [
+            98.823,
+            107.183
+          ],
+          "end": [
+            98.81,
+            107.097
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0871,
+          "width_mm": 0.2,
+          "start": [
+            98.81,
+            107.097
+          ],
+          "end": [
+            98.789,
+            107.013
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0871,
+          "width_mm": 0.2,
+          "start": [
+            98.789,
+            107.013
+          ],
+          "end": [
+            98.76,
+            106.93
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0871,
+          "width_mm": 0.2,
+          "start": [
+            98.76,
+            106.93
+          ],
+          "end": [
+            98.723,
+            106.852
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0871,
+          "width_mm": 0.2,
+          "start": [
+            98.723,
+            106.852
+          ],
+          "end": [
+            98.678,
+            106.777
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0871,
+          "width_mm": 0.2,
+          "start": [
+            98.678,
+            106.777
+          ],
+          "end": [
+            98.626,
+            106.707
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0871,
+          "width_mm": 0.2,
+          "start": [
+            98.626,
+            106.707
+          ],
+          "end": [
+            98.567,
+            106.642
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2073,
+          "width_mm": 0.3,
+          "start": [
+            107.153,
+            108.623
+          ],
+          "end": [
+            107.36,
+            108.612
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2073,
+          "width_mm": 0.3,
+          "start": [
+            107.36,
+            108.612
+          ],
+          "end": [
+            107.565,
+            108.582
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2073,
+          "width_mm": 0.3,
+          "start": [
+            107.565,
+            108.582
+          ],
+          "end": [
+            107.766,
+            108.532
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2073,
+          "width_mm": 0.3,
+          "start": [
+            107.766,
+            108.532
+          ],
+          "end": [
+            107.961,
+            108.462
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2073,
+          "width_mm": 0.3,
+          "start": [
+            107.961,
+            108.462
+          ],
+          "end": [
+            108.148,
+            108.373
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2073,
+          "width_mm": 0.3,
+          "start": [
+            108.148,
+            108.373
+          ],
+          "end": [
+            108.326,
+            108.266
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2073,
+          "width_mm": 0.3,
+          "start": [
+            108.326,
+            108.266
+          ],
+          "end": [
+            108.493,
+            108.143
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2073,
+          "width_mm": 0.3,
+          "start": [
+            108.493,
+            108.143
+          ],
+          "end": [
+            108.646,
+            108.004
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0017,
+          "width_mm": 0.3,
+          "start": [
+            95.2,
+            113.623
+          ],
+          "end": [
+            95.202,
+            113.622
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0017,
+          "width_mm": 0.3,
+          "start": [
+            95.202,
+            113.622
+          ],
+          "end": [
+            95.204,
+            113.622
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0017,
+          "width_mm": 0.3,
+          "start": [
+            95.204,
+            113.622
+          ],
+          "end": [
+            95.205,
+            113.622
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0017,
+          "width_mm": 0.3,
+          "start": [
+            95.205,
+            113.622
+          ],
+          "end": [
+            95.207,
+            113.621
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0017,
+          "width_mm": 0.3,
+          "start": [
+            95.207,
+            113.621
+          ],
+          "end": [
+            95.208,
+            113.62
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0017,
+          "width_mm": 0.3,
+          "start": [
+            95.208,
+            113.62
+          ],
+          "end": [
+            95.21,
+            113.62
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0017,
+          "width_mm": 0.3,
+          "start": [
+            95.21,
+            113.62
+          ],
+          "end": [
+            95.211,
+            113.619
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0017,
+          "width_mm": 0.3,
+          "start": [
+            95.211,
+            113.619
+          ],
+          "end": [
+            95.213,
+            113.618
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2097,
+          "width_mm": 0.3,
+          "start": [
+            100.24,
+            107.21
+          ],
+          "end": [
+            100.23,
+            107.001
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2097,
+          "width_mm": 0.3,
+          "start": [
+            100.23,
+            107.001
+          ],
+          "end": [
+            100.199,
+            106.793
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2097,
+          "width_mm": 0.3,
+          "start": [
+            100.199,
+            106.793
+          ],
+          "end": [
+            100.148,
+            106.59
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2097,
+          "width_mm": 0.3,
+          "start": [
+            100.148,
+            106.59
+          ],
+          "end": [
+            100.077,
+            106.392
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2097,
+          "width_mm": 0.3,
+          "start": [
+            100.077,
+            106.392
+          ],
+          "end": [
+            99.988,
+            106.203
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2097,
+          "width_mm": 0.3,
+          "start": [
+            99.988,
+            106.203
+          ],
+          "end": [
+            99.88,
+            106.023
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2097,
+          "width_mm": 0.3,
+          "start": [
+            99.88,
+            106.023
+          ],
+          "end": [
+            99.755,
+            105.855
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.2097,
+          "width_mm": 0.3,
+          "start": [
+            99.755,
+            105.855
+          ],
+          "end": [
+            99.614,
+            105.699
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1414,
+          "width_mm": 0.3,
+          "start": [
+            105.74,
+            115.654
+          ],
+          "end": [
+            105.747,
+            115.795
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1414,
+          "width_mm": 0.3,
+          "start": [
+            105.747,
+            115.795
+          ],
+          "end": [
+            105.768,
+            115.935
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1414,
+          "width_mm": 0.3,
+          "start": [
+            105.768,
+            115.935
+          ],
+          "end": [
+            105.803,
+            116.072
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1414,
+          "width_mm": 0.3,
+          "start": [
+            105.803,
+            116.072
+          ],
+          "end": [
+            105.85,
+            116.205
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1414,
+          "width_mm": 0.3,
+          "start": [
+            105.85,
+            116.205
+          ],
+          "end": [
+            105.911,
+            116.333
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1414,
+          "width_mm": 0.3,
+          "start": [
+            105.911,
+            116.333
+          ],
+          "end": [
+            105.983,
+            116.454
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1414,
+          "width_mm": 0.3,
+          "start": [
+            105.983,
+            116.454
+          ],
+          "end": [
+            106.068,
+            116.568
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1414,
+          "width_mm": 0.3,
+          "start": [
+            106.068,
+            116.568
+          ],
+          "end": [
+            106.162,
+            116.672
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1789,
+          "width_mm": 0.3,
+          "start": [
+            96.963,
+            112.623
+          ],
+          "end": [
+            96.784,
+            112.631
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1789,
+          "width_mm": 0.3,
+          "start": [
+            96.784,
+            112.631
+          ],
+          "end": [
+            96.607,
+            112.658
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1789,
+          "width_mm": 0.3,
+          "start": [
+            96.607,
+            112.658
+          ],
+          "end": [
+            96.433,
+            112.701
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1789,
+          "width_mm": 0.3,
+          "start": [
+            96.433,
+            112.701
+          ],
+          "end": [
+            96.265,
+            112.761
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1789,
+          "width_mm": 0.3,
+          "start": [
+            96.265,
+            112.761
+          ],
+          "end": [
+            96.103,
+            112.838
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 50.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 50.0
+          },
+          "status": "warn",
+          "notes": "Primary ref plane 50% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1789,
+          "width_mm": 0.3,
+          "start": [
+            96.103,
+            112.838
+          ],
+          "end": [
+            95.95,
+            112.93
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1789,
+          "width_mm": 0.3,
+          "start": [
+            95.95,
+            112.93
+          ],
+          "end": [
+            95.806,
+            113.036
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1789,
+          "width_mm": 0.3,
+          "start": [
+            95.806,
+            113.036
+          ],
+          "end": [
+            95.674,
+            113.156
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        }
+      ]
+    },
+    {
+      "net": "Net-(U1-NRST)",
+      "length_mm": 9.997,
+      "weighted_primary_pct": 39.4,
+      "weighted_coplanar_pct": 9.9,
+      "worst_status": "fail",
+      "worst_segment": {
+        "layer": "F.Cu",
+        "length_mm": 0.7058,
+        "width_mm": 0.3,
+        "start": [
+          96.17,
+          111.89
+        ],
+        "end": [
+          96.876,
+          111.89
+        ],
+        "primary_ref": "B.Cu",
+        "coplanar_ref": "F.Cu",
+        "primary_pct": 0.0,
+        "coplanar_pct": 0.0,
+        "dominant": "GND",
+        "by_net": {
+          "GND": 0.0
+        },
+        "status": "fail",
+        "notes": "Primary ref plane 0% covered (GND)"
+      },
+      "segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.3059,
+          "width_mm": 0.3,
+          "start": [
+            98.828,
+            111.623
+          ],
+          "end": [
+            97.522,
+            111.623
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.7058,
+          "width_mm": 0.3,
+          "start": [
+            96.17,
+            111.89
+          ],
+          "end": [
+            96.876,
+            111.89
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.9733,
+          "width_mm": 0.3,
+          "start": [
+            90.49,
+            115.9
+          ],
+          "end": [
+            91.463,
+            115.9
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1106,
+          "width_mm": 0.3,
+          "start": [
+            91.463,
+            115.9
+          ],
+          "end": [
+            91.574,
+            115.895
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 50.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 50.0
+          },
+          "status": "warn",
+          "notes": "Primary ref plane 50% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1106,
+          "width_mm": 0.3,
+          "start": [
+            91.574,
+            115.895
+          ],
+          "end": [
+            91.683,
+            115.878
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1106,
+          "width_mm": 0.3,
+          "start": [
+            91.683,
+            115.878
+          ],
+          "end": [
+            91.79,
+            115.851
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1106,
+          "width_mm": 0.3,
+          "start": [
+            91.79,
+            115.851
+          ],
+          "end": [
+            91.894,
+            115.814
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1106,
+          "width_mm": 0.3,
+          "start": [
+            91.894,
+            115.814
+          ],
+          "end": [
+            91.994,
+            115.767
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1106,
+          "width_mm": 0.3,
+          "start": [
+            91.994,
+            115.767
+          ],
+          "end": [
+            92.089,
+            115.71
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1106,
+          "width_mm": 0.3,
+          "start": [
+            92.089,
+            115.71
+          ],
+          "end": [
+            92.178,
+            115.644
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1106,
+          "width_mm": 0.3,
+          "start": [
+            92.178,
+            115.644
+          ],
+          "end": [
+            92.26,
+            115.57
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0176,
+          "width_mm": 0.3,
+          "start": [
+            96.876,
+            111.89
+          ],
+          "end": [
+            96.893,
+            111.889
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0176,
+          "width_mm": 0.3,
+          "start": [
+            96.893,
+            111.889
+          ],
+          "end": [
+            96.911,
+            111.887
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0176,
+          "width_mm": 0.3,
+          "start": [
+            96.911,
+            111.887
+          ],
+          "end": [
+            96.928,
+            111.882
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0176,
+          "width_mm": 0.3,
+          "start": [
+            96.928,
+            111.882
+          ],
+          "end": [
+            96.944,
+            111.876
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0176,
+          "width_mm": 0.3,
+          "start": [
+            96.944,
+            111.876
+          ],
+          "end": [
+            96.96,
+            111.869
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0176,
+          "width_mm": 0.3,
+          "start": [
+            96.96,
+            111.869
+          ],
+          "end": [
+            96.975,
+            111.86
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 25.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 25.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 25% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0176,
+          "width_mm": 0.3,
+          "start": [
+            96.975,
+            111.86
+          ],
+          "end": [
+            96.989,
+            111.849
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0176,
+          "width_mm": 0.3,
+          "start": [
+            96.989,
+            111.849
+          ],
+          "end": [
+            97.002,
+            111.838
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.072,
+          "width_mm": 0.3,
+          "start": [
+            97.522,
+            111.623
+          ],
+          "end": [
+            97.45,
+            111.626
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.072,
+          "width_mm": 0.3,
+          "start": [
+            97.45,
+            111.626
+          ],
+          "end": [
+            97.378,
+            111.637
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.072,
+          "width_mm": 0.3,
+          "start": [
+            97.378,
+            111.637
+          ],
+          "end": [
+            97.308,
+            111.654
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.072,
+          "width_mm": 0.3,
+          "start": [
+            97.308,
+            111.654
+          ],
+          "end": [
+            97.241,
+            111.678
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.072,
+          "width_mm": 0.3,
+          "start": [
+            97.241,
+            111.678
+          ],
+          "end": [
+            97.176,
+            111.709
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.072,
+          "width_mm": 0.3,
+          "start": [
+            97.176,
+            111.709
+          ],
+          "end": [
+            97.114,
+            111.746
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.072,
+          "width_mm": 0.3,
+          "start": [
+            97.114,
+            111.746
+          ],
+          "end": [
+            97.056,
+            111.789
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.072,
+          "width_mm": 0.3,
+          "start": [
+            97.056,
+            111.789
+          ],
+          "end": [
+            97.002,
+            111.838
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 4.9743,
+          "width_mm": 0.3,
+          "start": [
+            92.653,
+            115.407
+          ],
+          "end": [
+            96.17,
+            111.89
+          ],
+          "primary_ref": "F.Cu",
+          "coplanar_ref": "B.Cu",
+          "primary_pct": 0.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 0.0
+          },
+          "status": "fail",
+          "notes": "Primary ref plane 0% covered (GND)"
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.0545,
+          "width_mm": 0.3,
+          "start": [
+            92.26,
+            115.57
+          ],
+          "end": [
+            92.314,
+            115.567
+          ],
+          "primary_ref": "F.Cu",
+          "coplanar_ref": "B.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.0545,
+          "width_mm": 0.3,
+          "start": [
+            92.314,
+            115.567
+          ],
+          "end": [
+            92.368,
+            115.559
+          ],
+          "primary_ref": "F.Cu",
+          "coplanar_ref": "B.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.0545,
+          "width_mm": 0.3,
+          "start": [
+            92.368,
+            115.559
+          ],
+          "end": [
+            92.421,
+            115.546
+          ],
+          "primary_ref": "F.Cu",
+          "coplanar_ref": "B.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.0545,
+          "width_mm": 0.3,
+          "start": [
+            92.421,
+            115.546
+          ],
+          "end": [
+            92.472,
+            115.528
+          ],
+          "primary_ref": "F.Cu",
+          "coplanar_ref": "B.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.0545,
+          "width_mm": 0.3,
+          "start": [
+            92.472,
+            115.528
+          ],
+          "end": [
+            92.522,
+            115.504
+          ],
+          "primary_ref": "F.Cu",
+          "coplanar_ref": "B.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.0545,
+          "width_mm": 0.3,
+          "start": [
+            92.522,
+            115.504
+          ],
+          "end": [
+            92.568,
+            115.476
+          ],
+          "primary_ref": "F.Cu",
+          "coplanar_ref": "B.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.0545,
+          "width_mm": 0.3,
+          "start": [
+            92.568,
+            115.476
+          ],
+          "end": [
+            92.612,
+            115.444
+          ],
+          "primary_ref": "F.Cu",
+          "coplanar_ref": "B.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "B.Cu",
+          "length_mm": 0.0545,
+          "width_mm": 0.3,
+          "start": [
+            92.612,
+            115.444
+          ],
+          "end": [
+            92.653,
+            115.407
+          ],
+          "primary_ref": "F.Cu",
+          "coplanar_ref": "B.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 100.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        }
+      ]
+    },
+    {
+      "net": "Net-(U1-PD1)",
+      "length_mm": 8.56,
+      "weighted_primary_pct": 100.0,
+      "weighted_coplanar_pct": 0.0,
+      "worst_status": "pass",
+      "worst_segment": {
+        "layer": "F.Cu",
+        "length_mm": 0.0641,
+        "width_mm": 0.2,
+        "start": [
+          93.74,
+          111.219
+        ],
+        "end": [
+          93.8,
+          111.198
+        ],
+        "primary_ref": "B.Cu",
+        "coplanar_ref": "F.Cu",
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "dominant": "GND",
+        "by_net": {
+          "GND": 100.0
+        },
+        "status": "pass",
+        "notes": "Primary ref plane 100% covered (GND)"
+      },
+      "segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0641,
+          "width_mm": 0.2,
+          "start": [
+            93.74,
+            111.219
+          ],
+          "end": [
+            93.8,
+            111.198
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0646,
+          "width_mm": 0.2,
+          "start": [
+            93.616,
+            111.271
+          ],
+          "end": [
+            93.675,
+            111.245
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0669,
+          "width_mm": 0.2,
+          "start": [
+            94.095,
+            111.121
+          ],
+          "end": [
+            94.161,
+            111.109
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0685,
+          "width_mm": 0.2,
+          "start": [
+            93.105,
+            111.593
+          ],
+          "end": [
+            93.158,
+            111.55
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0695,
+          "width_mm": 0.2,
+          "start": [
+            93.553,
+            111.3
+          ],
+          "end": [
+            93.616,
+            111.271
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.1614,
+          "width_mm": 0.2,
+          "start": [
+            90.522,
+            111.838
+          ],
+          "end": [
+            92.684,
+            111.838
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0687,
+          "width_mm": 0.2,
+          "start": [
+            93.21,
+            111.51
+          ],
+          "end": [
+            93.266,
+            111.469
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0757,
+          "width_mm": 0.2,
+          "start": [
+            92.793,
+            111.882
+          ],
+          "end": [
+            92.846,
+            111.829
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0523,
+          "width_mm": 0.2,
+          "start": [
+            94.286,
+            111.095
+          ],
+          "end": [
+            94.338,
+            111.091
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0649,
+          "width_mm": 0.2,
+          "start": [
+            93.495,
+            111.33
+          ],
+          "end": [
+            93.553,
+            111.3
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0651,
+          "width_mm": 0.2,
+          "start": [
+            93.378,
+            111.396
+          ],
+          "end": [
+            93.434,
+            111.363
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0692,
+          "width_mm": 0.2,
+          "start": [
+            93.434,
+            111.363
+          ],
+          "end": [
+            93.495,
+            111.33
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0588,
+          "width_mm": 0.2,
+          "start": [
+            93.8,
+            111.198
+          ],
+          "end": [
+            93.856,
+            111.179
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 4.4141,
+          "width_mm": 0.2,
+          "start": [
+            94.338,
+            111.091
+          ],
+          "end": [
+            98.752,
+            111.091
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0574,
+          "width_mm": 0.2,
+          "start": [
+            94.039,
+            111.132
+          ],
+          "end": [
+            94.095,
+            111.121
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0653,
+          "width_mm": 0.2,
+          "start": [
+            93.266,
+            111.469
+          ],
+          "end": [
+            93.32,
+            111.433
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0647,
+          "width_mm": 0.2,
+          "start": [
+            93.856,
+            111.179
+          ],
+          "end": [
+            93.918,
+            111.161
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0684,
+          "width_mm": 0.2,
+          "start": [
+            93.006,
+            111.682
+          ],
+          "end": [
+            93.056,
+            111.636
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0655,
+          "width_mm": 0.2,
+          "start": [
+            93.975,
+            111.146
+          ],
+          "end": [
+            94.039,
+            111.132
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.07,
+          "width_mm": 0.2,
+          "start": [
+            93.675,
+            111.245
+          ],
+          "end": [
+            93.74,
+            111.219
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1513,
+          "width_mm": 0.2,
+          "start": [
+            92.846,
+            111.829
+          ],
+          "end": [
+            92.959,
+            111.729
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0558,
+          "width_mm": 0.2,
+          "start": [
+            94.161,
+            111.109
+          ],
+          "end": [
+            94.216,
+            111.102
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0582,
+          "width_mm": 0.2,
+          "start": [
+            93.918,
+            111.161
+          ],
+          "end": [
+            93.975,
+            111.146
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0654,
+          "width_mm": 0.2,
+          "start": [
+            93.158,
+            111.55
+          ],
+          "end": [
+            93.21,
+            111.51
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0655,
+          "width_mm": 0.2,
+          "start": [
+            93.056,
+            111.636
+          ],
+          "end": [
+            93.105,
+            111.593
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0656,
+          "width_mm": 0.2,
+          "start": [
+            92.959,
+            111.729
+          ],
+          "end": [
+            93.006,
+            111.682
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0698,
+          "width_mm": 0.2,
+          "start": [
+            94.216,
+            111.102
+          ],
+          "end": [
+            94.286,
+            111.095
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0689,
+          "width_mm": 0.2,
+          "start": [
+            93.32,
+            111.433
+          ],
+          "end": [
+            93.378,
+            111.396
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0105,
+          "width_mm": 0.2,
+          "start": [
+            98.752,
+            111.091
+          ],
+          "end": [
+            98.762,
+            111.092
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0105,
+          "width_mm": 0.2,
+          "start": [
+            98.762,
+            111.092
+          ],
+          "end": [
+            98.773,
+            111.093
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0105,
+          "width_mm": 0.2,
+          "start": [
+            98.773,
+            111.093
+          ],
+          "end": [
+            98.783,
+            111.096
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0105,
+          "width_mm": 0.2,
+          "start": [
+            98.783,
+            111.096
+          ],
+          "end": [
+            98.793,
+            111.099
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0105,
+          "width_mm": 0.2,
+          "start": [
+            98.793,
+            111.099
+          ],
+          "end": [
+            98.802,
+            111.104
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0105,
+          "width_mm": 0.2,
+          "start": [
+            98.802,
+            111.104
+          ],
+          "end": [
+            98.811,
+            111.109
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0105,
+          "width_mm": 0.2,
+          "start": [
+            98.811,
+            111.109
+          ],
+          "end": [
+            98.82,
+            111.115
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0105,
+          "width_mm": 0.2,
+          "start": [
+            98.82,
+            111.115
+          ],
+          "end": [
+            98.828,
+            111.123
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0151,
+          "width_mm": 0.2,
+          "start": [
+            92.684,
+            111.838
+          ],
+          "end": [
+            92.699,
+            111.838
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0151,
+          "width_mm": 0.2,
+          "start": [
+            92.699,
+            111.838
+          ],
+          "end": [
+            92.714,
+            111.84
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0151,
+          "width_mm": 0.2,
+          "start": [
+            92.714,
+            111.84
+          ],
+          "end": [
+            92.728,
+            111.844
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0151,
+          "width_mm": 0.2,
+          "start": [
+            92.728,
+            111.844
+          ],
+          "end": [
+            92.743,
+            111.849
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0151,
+          "width_mm": 0.2,
+          "start": [
+            92.743,
+            111.849
+          ],
+          "end": [
+            92.756,
+            111.856
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0151,
+          "width_mm": 0.2,
+          "start": [
+            92.756,
+            111.856
+          ],
+          "end": [
+            92.769,
+            111.863
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0151,
+          "width_mm": 0.2,
+          "start": [
+            92.769,
+            111.863
+          ],
+          "end": [
+            92.781,
+            111.872
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0151,
+          "width_mm": 0.2,
+          "start": [
+            92.781,
+            111.872
+          ],
+          "end": [
+            92.793,
+            111.882
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        }
+      ]
+    },
+    {
+      "net": "Net-(U1-PD0)",
+      "length_mm": 5.998,
+      "weighted_primary_pct": 100.0,
+      "weighted_coplanar_pct": 0.0,
+      "worst_status": "pass",
+      "worst_segment": {
+        "layer": "F.Cu",
+        "length_mm": 1.6841,
+        "width_mm": 0.2,
+        "start": [
+          94.858,
+          108.172
+        ],
+        "end": [
+          94.858,
+          109.857
+        ],
+        "primary_ref": "B.Cu",
+        "coplanar_ref": "F.Cu",
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "dominant": "GND",
+        "by_net": {
+          "GND": 100.0
+        },
+        "status": "pass",
+        "notes": "Primary ref plane 100% covered (GND)"
+      },
+      "segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 1.6841,
+          "width_mm": 0.2,
+          "start": [
+            94.858,
+            108.172
+          ],
+          "end": [
+            94.858,
+            109.857
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.7727,
+          "width_mm": 0.2,
+          "start": [
+            98.828,
+            110.623
+          ],
+          "end": [
+            96.055,
+            110.623
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0452,
+          "width_mm": 0.2,
+          "start": [
+            94.858,
+            109.857
+          ],
+          "end": [
+            94.86,
+            109.902
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0452,
+          "width_mm": 0.2,
+          "start": [
+            94.86,
+            109.902
+          ],
+          "end": [
+            94.866,
+            109.947
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0452,
+          "width_mm": 0.2,
+          "start": [
+            94.866,
+            109.947
+          ],
+          "end": [
+            94.877,
+            109.99
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0452,
+          "width_mm": 0.2,
+          "start": [
+            94.877,
+            109.99
+          ],
+          "end": [
+            94.893,
+            110.033
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0452,
+          "width_mm": 0.2,
+          "start": [
+            94.893,
+            110.033
+          ],
+          "end": [
+            94.912,
+            110.074
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0452,
+          "width_mm": 0.2,
+          "start": [
+            94.912,
+            110.074
+          ],
+          "end": [
+            94.935,
+            110.113
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0452,
+          "width_mm": 0.2,
+          "start": [
+            94.935,
+            110.113
+          ],
+          "end": [
+            94.962,
+            110.149
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0452,
+          "width_mm": 0.2,
+          "start": [
+            94.962,
+            110.149
+          ],
+          "end": [
+            94.993,
+            110.183
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1474,
+          "width_mm": 0.2,
+          "start": [
+            96.055,
+            110.623
+          ],
+          "end": [
+            95.908,
+            110.615
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1474,
+          "width_mm": 0.2,
+          "start": [
+            95.908,
+            110.615
+          ],
+          "end": [
+            95.762,
+            110.594
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1474,
+          "width_mm": 0.2,
+          "start": [
+            95.762,
+            110.594
+          ],
+          "end": [
+            95.619,
+            110.558
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1474,
+          "width_mm": 0.2,
+          "start": [
+            95.619,
+            110.558
+          ],
+          "end": [
+            95.48,
+            110.508
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1474,
+          "width_mm": 0.2,
+          "start": [
+            95.48,
+            110.508
+          ],
+          "end": [
+            95.347,
+            110.445
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1474,
+          "width_mm": 0.2,
+          "start": [
+            95.347,
+            110.445
+          ],
+          "end": [
+            95.22,
+            110.369
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1474,
+          "width_mm": 0.2,
+          "start": [
+            95.22,
+            110.369
+          ],
+          "end": [
+            95.102,
+            110.282
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.1474,
+          "width_mm": 0.2,
+          "start": [
+            95.102,
+            110.282
+          ],
+          "end": [
+            94.993,
+            110.183
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        }
+      ]
+    },
+    {
+      "net": "Net-(U1-BOOT0)",
+      "length_mm": 2.552,
+      "weighted_primary_pct": 100.0,
+      "weighted_coplanar_pct": 0.0,
+      "worst_status": "pass",
+      "worst_segment": {
+        "layer": "F.Cu",
+        "length_mm": 2.2836,
+        "width_mm": 0.3,
+        "start": [
+          102.24,
+          104.926
+        ],
+        "end": [
+          102.24,
+          107.21
+        ],
+        "primary_ref": "B.Cu",
+        "coplanar_ref": "F.Cu",
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "dominant": "GND",
+        "by_net": {
+          "GND": 100.0
+        },
+        "status": "pass",
+        "notes": "Primary ref plane 100% covered (GND)"
+      },
+      "segments": [
+        {
+          "layer": "F.Cu",
+          "length_mm": 2.2836,
+          "width_mm": 0.3,
+          "start": [
+            102.24,
+            104.926
+          ],
+          "end": [
+            102.24,
+            107.21
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0335,
+          "width_mm": 0.3,
+          "start": [
+            102.34,
+            104.685
+          ],
+          "end": [
+            102.317,
+            104.71
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0335,
+          "width_mm": 0.3,
+          "start": [
+            102.317,
+            104.71
+          ],
+          "end": [
+            102.298,
+            104.737
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0335,
+          "width_mm": 0.3,
+          "start": [
+            102.298,
+            104.737
+          ],
+          "end": [
+            102.28,
+            104.765
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0335,
+          "width_mm": 0.3,
+          "start": [
+            102.28,
+            104.765
+          ],
+          "end": [
+            102.266,
+            104.796
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0335,
+          "width_mm": 0.3,
+          "start": [
+            102.266,
+            104.796
+          ],
+          "end": [
+            102.255,
+            104.827
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0335,
+          "width_mm": 0.3,
+          "start": [
+            102.255,
+            104.827
+          ],
+          "end": [
+            102.247,
+            104.86
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0335,
+          "width_mm": 0.3,
+          "start": [
+            102.247,
+            104.86
+          ],
+          "end": [
+            102.242,
+            104.893
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        },
+        {
+          "layer": "F.Cu",
+          "length_mm": 0.0335,
+          "width_mm": 0.3,
+          "start": [
+            102.242,
+            104.893
+          ],
+          "end": [
+            102.24,
+            104.926
+          ],
+          "primary_ref": "B.Cu",
+          "coplanar_ref": "F.Cu",
+          "primary_pct": 100.0,
+          "coplanar_pct": 0.0,
+          "dominant": "GND",
+          "by_net": {
+            "GND": 100.0
+          },
+          "status": "pass",
+          "notes": "Primary ref plane 100% covered (GND)"
+        }
+      ]
+    }
+  ],
+  "vias_in_region": [
+    {
+      "at": [
+        93.922,
+        112.752
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        93.812,
+        116.213
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        108.362,
+        109.003
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        91.623,
+        110.243
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        100.593,
+        105.832
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        93.093,
+        109.172
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        96.502,
+        115.153
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        97.013,
+        114.312
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        101.2,
+        103.04
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        97.743,
+        107.623
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        105.373,
+        116.703
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "GND",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": true
+    },
+    {
+      "at": [
+        96.17,
+        111.89
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "Net-(U1-NRST)",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": false
+    },
+    {
+      "at": [
+        92.26,
+        115.57
+      ],
+      "size_mm": 0.6,
+      "drill_mm": 0.3,
+      "net": "Net-(U1-NRST)",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "B.Cu_gnd": false
+    }
+  ],
+  "crystal_clearance_mm": [
+    {
+      "nets": [
+        "Net-(U1-NRST)",
+        "Net-(U1-PD1)"
+      ],
+      "layer": "F.Cu",
+      "edge_mm": 0.25
+    },
+    {
+      "nets": [
+        "Net-(U1-PD0)",
+        "Net-(U1-PD1)"
+      ],
+      "layer": "F.Cu",
+      "edge_mm": 0.269
+    },
+    {
+      "nets": [
+        "Net-(U1-NRST)",
+        "Net-(U1-PD0)"
+      ],
+      "layer": "F.Cu",
+      "edge_mm": 0.75
+    },
+    {
+      "nets": [
+        "/DBG_3.3V",
+        "Net-(U1-PD1)"
+      ],
+      "layer": "F.Cu",
+      "edge_mm": 1.25
+    },
+    {
+      "nets": [
+        "/DBG_3.3V",
+        "Net-(U1-PD0)"
+      ],
+      "layer": "F.Cu",
+      "edge_mm": 1.75
+    },
+    {
+      "nets": [
+        "Net-(U1-BOOT0)",
+        "Net-(U1-PD0)"
+      ],
+      "layer": "F.Cu",
+      "edge_mm": 4.576
+    },
+    {
+      "nets": [
+        "Net-(U1-BOOT0)",
+        "Net-(U1-PD1)"
+      ],
+      "layer": "F.Cu",
+      "edge_mm": 4.941
+    }
+  ],
+  "tp1": {
+    "at": [
+      90.49,
+      115.9
+    ],
+    "value": "NRST",
+    "F.Cu_gnd_ray": {
+      "rays": [
+        {
+          "deg": 0,
+          "clear_mm": null
+        },
+        {
+          "deg": 22,
+          "clear_mm": null
+        },
+        {
+          "deg": 45,
+          "clear_mm": null
+        },
+        {
+          "deg": 68,
+          "clear_mm": null
+        },
+        {
+          "deg": 90,
+          "clear_mm": null
+        },
+        {
+          "deg": 112,
+          "clear_mm": null
+        },
+        {
+          "deg": 135,
+          "clear_mm": null
+        },
+        {
+          "deg": 158,
+          "clear_mm": null
+        },
+        {
+          "deg": 180,
+          "clear_mm": null
+        },
+        {
+          "deg": 202,
+          "clear_mm": null
+        },
+        {
+          "deg": 225,
+          "clear_mm": null
+        },
+        {
+          "deg": 247,
+          "clear_mm": null
+        },
+        {
+          "deg": 270,
+          "clear_mm": null
+        },
+        {
+          "deg": 292,
+          "clear_mm": null
+        },
+        {
+          "deg": 315,
+          "clear_mm": null
+        },
+        {
+          "deg": 338,
+          "clear_mm": null
+        }
+      ],
+      "min_clear_mm": null,
+      "max_clear_mm": null,
+      "open_rays": 16
+    },
+    "B.Cu_gnd_ray": {
+      "rays": [
+        {
+          "deg": 0,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 22,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 45,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 68,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 90,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 112,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 135,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 158,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 180,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 202,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 225,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 247,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 270,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 292,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 315,
+          "clear_mm": 0.05
+        },
+        {
+          "deg": 338,
+          "clear_mm": 0.05
+        }
+      ],
+      "min_clear_mm": 0.05,
+      "max_clear_mm": 0.05,
+      "open_rays": 0
+    },
+    "F.Cu_window": {
+      "layer": "F.Cu",
+      "window_mm": 6.0,
+      "missing_pct": 100.0,
+      "missing_bbox": {
+        "min_x": 87.49,
+        "max_x": 93.29,
+        "min_y": 112.9,
+        "max_y": 118.7
+      }
+    },
+    "B.Cu_window": {
+      "layer": "B.Cu",
+      "window_mm": 6.0,
+      "missing_pct": 8.4,
+      "missing_bbox": {
+        "min_x": 91.49,
+        "max_x": 93.29,
+        "min_y": 113.9,
+        "max_y": 116.3
+      }
+    }
+  },
+  "crosstalk": [
+    {
+      "nets": [
+        "Net-(U1-PD0)",
+        "Net-(U1-PD1)"
+      ],
+      "layer": "F.Cu",
+      "min_edge_mm": 0.269,
+      "coupled_length_mm": 2.697,
+      "crystal_pair": true,
+      "touches_crystal": true,
+      "directions": [
+        {
+          "aggressor": "Net-(U1-PD0)",
+          "victim": "Net-(U1-PD1)",
+          "edge_model": "8MHz_sine_10_90",
+          "v_step_v": 3.3,
+          "rise_time_ns": 37.0,
+          "induced_mv": 2.9713,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.972511,
+          "s_over_h": 0.17
+        },
+        {
+          "aggressor": "Net-(U1-PD1)",
+          "victim": "Net-(U1-PD0)",
+          "edge_model": "8MHz_sine_10_90",
+          "v_step_v": 3.3,
+          "rise_time_ns": 37.0,
+          "induced_mv": 2.9713,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.972511,
+          "s_over_h": 0.17
+        }
+      ],
+      "sample_at_mm": [
+        97.403,
+        111.091
+      ]
+    },
+    {
+      "nets": [
+        "Net-(U1-NRST)",
+        "Net-(U1-PD1)"
+      ],
+      "layer": "F.Cu",
+      "min_edge_mm": 0.281,
+      "coupled_length_mm": 1.23,
+      "crystal_pair": false,
+      "touches_crystal": true,
+      "directions": [
+        {
+          "aggressor": "Net-(U1-NRST)",
+          "victim": "Net-(U1-PD1)",
+          "edge_model": "nrst_with_100nF",
+          "v_step_v": 3.3,
+          "rise_time_ns": 1000.0,
+          "induced_mv": 0.05,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.970079,
+          "s_over_h": 0.18
+        },
+        {
+          "aggressor": "Net-(U1-NRST)",
+          "victim": "Net-(U1-PD1)",
+          "edge_model": "nrst_if_no_cap_5ns",
+          "v_step_v": 3.3,
+          "rise_time_ns": 5.0,
+          "induced_mv": 10.0027,
+          "status": "warn",
+          "saturated": false,
+          "kb_geom": 0.970079,
+          "s_over_h": 0.18
+        },
+        {
+          "aggressor": "Net-(U1-PD1)",
+          "victim": "Net-(U1-NRST)",
+          "edge_model": "8MHz_sine_10_90",
+          "v_step_v": 3.3,
+          "rise_time_ns": 37.0,
+          "induced_mv": 1.3517,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.970079,
+          "s_over_h": 0.18
+        }
+      ],
+      "sample_at_mm": [
+        98.137,
+        111.623
+      ]
+    },
+    {
+      "nets": [
+        "Net-(U1-NRST)",
+        "Net-(U1-PD0)"
+      ],
+      "layer": "F.Cu",
+      "min_edge_mm": 0.75,
+      "coupled_length_mm": 1.306,
+      "crystal_pair": false,
+      "touches_crystal": true,
+      "directions": [
+        {
+          "aggressor": "Net-(U1-NRST)",
+          "victim": "Net-(U1-PD0)",
+          "edge_model": "nrst_with_100nF",
+          "v_step_v": 3.3,
+          "rise_time_ns": 1000.0,
+          "induced_mv": 0.0449,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.819856,
+          "s_over_h": 0.47
+        },
+        {
+          "aggressor": "Net-(U1-NRST)",
+          "victim": "Net-(U1-PD0)",
+          "edge_model": "nrst_if_no_cap_5ns",
+          "v_step_v": 3.3,
+          "rise_time_ns": 5.0,
+          "induced_mv": 8.9761,
+          "status": "warn",
+          "saturated": false,
+          "kb_geom": 0.819856,
+          "s_over_h": 0.47
+        },
+        {
+          "aggressor": "Net-(U1-PD0)",
+          "victim": "Net-(U1-NRST)",
+          "edge_model": "8MHz_sine_10_90",
+          "v_step_v": 3.3,
+          "rise_time_ns": 37.0,
+          "induced_mv": 1.213,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.819856,
+          "s_over_h": 0.47
+        }
+      ],
+      "sample_at_mm": [
+        98.175,
+        111.623
+      ]
+    },
+    {
+      "nets": [
+        "/DBG_3.3V",
+        "Net-(U1-PD1)"
+      ],
+      "layer": "F.Cu",
+      "min_edge_mm": 1.281,
+      "coupled_length_mm": 1.789,
+      "crystal_pair": false,
+      "touches_crystal": true,
+      "directions": [
+        {
+          "aggressor": "/DBG_3.3V",
+          "victim": "Net-(U1-PD1)",
+          "edge_model": "power_50mV_ripple",
+          "v_step_v": 0.05,
+          "rise_time_ns": 1000.0,
+          "induced_mv": 0.0007,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.609384,
+          "s_over_h": 0.8
+        },
+        {
+          "aggressor": "Net-(U1-PD1)",
+          "victim": "/DBG_3.3V",
+          "edge_model": "8MHz_sine_10_90",
+          "v_step_v": 3.3,
+          "rise_time_ns": 37.0,
+          "induced_mv": 1.235,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.609384,
+          "s_over_h": 0.8
+        }
+      ],
+      "sample_at_mm": [
+        97.857,
+        111.091
+      ]
+    },
+    {
+      "nets": [
+        "/DBG_3.3V",
+        "Net-(U1-PD0)"
+      ],
+      "layer": "F.Cu",
+      "min_edge_mm": 1.75,
+      "coupled_length_mm": 1.865,
+      "crystal_pair": false,
+      "touches_crystal": true,
+      "directions": [
+        {
+          "aggressor": "/DBG_3.3V",
+          "victim": "Net-(U1-PD0)",
+          "edge_model": "power_50mV_ripple",
+          "v_step_v": 0.05,
+          "rise_time_ns": 1000.0,
+          "induced_mv": 0.0005,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.455313,
+          "s_over_h": 1.09
+        },
+        {
+          "aggressor": "Net-(U1-PD0)",
+          "victim": "/DBG_3.3V",
+          "edge_model": "8MHz_sine_10_90",
+          "v_step_v": 3.3,
+          "rise_time_ns": 37.0,
+          "induced_mv": 0.962,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.455313,
+          "s_over_h": 1.09
+        }
+      ],
+      "sample_at_mm": [
+        97.895,
+        110.623
+      ]
+    },
+    {
+      "nets": [
+        "/DBG_3.3V",
+        "Net-(U1-NRST)"
+      ],
+      "layer": "F.Cu",
+      "min_edge_mm": 0.7,
+      "coupled_length_mm": 1.306,
+      "crystal_pair": false,
+      "touches_crystal": false,
+      "directions": [
+        {
+          "aggressor": "/DBG_3.3V",
+          "victim": "Net-(U1-NRST)",
+          "edge_model": "power_50mV_ripple",
+          "v_step_v": 0.05,
+          "rise_time_ns": 1000.0,
+          "induced_mv": 0.0007,
+          "status": "pass",
+          "saturated": false,
+          "kb_geom": 0.839344,
+          "s_over_h": 0.44
+        }
+      ],
+      "sample_at_mm": [
+        98.175,
+        111.623
+      ]
+    }
+  ],
+  "notes": [
+    "Return path uses plane_analysis.analyze_segment_return_path.",
+    "On 2 copper layers, primary reference of F.Cu is B.Cu; coplanar is F.Cu.",
+    "Default analyze_region_return_paths name filter (LX/FB/CLK/USB/FMC/ULPI) does not include NRST or PD0/PD1, so every non-ground routed net in the rectangle was sampled.",
+    "Crosstalk is analytical_si proximity heuristic. Thresholds 5 mV / 30 mV belong to the buck SW-FB pre-screen.",
+    "No stackup in the pcb file. h=1.6 mm, er=4.5 assumed.",
+    "Board is incomplete: unconnected-* nets were skipped."
+  ]
+}

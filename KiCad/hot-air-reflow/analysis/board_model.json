@@ -1,0 +1,1411 @@
+{
+  "generated_at": "2026-11-13T11:15:00.080119+00:00",
+  "pcb_file": "E:\\hot-air-reflow\\KiCad\\hot-air-reflow\\hot-air-reflow.kicad_pcb",
+  "pcb_resolution": "explicit --pcb",
+  "board": {
+    "source": "E:\\hot-air-reflow\\KiCad\\hot-air-reflow\\hot-air-reflow.kicad_pcb",
+    "board_thickness_mm": 1.6,
+    "copper_layers": [
+      "F.Cu",
+      "B.Cu"
+    ],
+    "stackup": [
+      {
+        "name": "F.Cu",
+        "type": "copper",
+        "thickness_mm": 0.035,
+        "material": "Copper",
+        "epsilon_r": null,
+        "loss_tangent": null
+      },
+      {
+        "name": "JLC2L-FR4",
+        "type": "core",
+        "thickness_mm": 1.53,
+        "material": "FR-4",
+        "epsilon_r": 4.5,
+        "loss_tangent": null
+      },
+      {
+        "name": "B.Cu",
+        "type": "copper",
+        "thickness_mm": 0.035,
+        "material": "Copper",
+        "epsilon_r": null,
+        "loss_tangent": null
+      }
+    ],
+    "net_count": 65,
+    "routed_net_count": 45,
+    "segment_count": 613,
+    "via_count": 61,
+    "zone_count": 15,
+    "keepout_count": 1,
+    "footprint_zone_count": 0,
+    "footprint_count": 68,
+    "zones_by_layer": {
+      "B.Cu": {
+        "": 1,
+        "GND": 1,
+        "Net-(Q2-T2)": 1
+      },
+      "F.Cu": {
+        "": 1,
+        "/VIN": 1,
+        "GND": 7,
+        "Net-(D2-A)": 1,
+        "Net-(P3-Pad1)": 1,
+        "Net-(Q1-S)": 1,
+        "Net-(Q2-T1)": 1,
+        "Net-(Q2-T2)": 1
+      }
+    },
+    "nets": [
+      {
+        "net_id": 5,
+        "net_name": "+3V3",
+        "total_length_mm": 177.701,
+        "segment_count": 119,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 54,
+        "net_name": "/ADC1_IN3",
+        "total_length_mm": 47.5837,
+        "segment_count": 14,
+        "via_count": 2,
+        "layers": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 39,
+        "net_name": "/DC",
+        "total_length_mm": 13.9706,
+        "segment_count": 8,
+        "via_count": 1,
+        "layers": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 10,
+        "net_name": "/ERROR_LED",
+        "total_length_mm": 4.4439,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 64,
+        "net_name": "/Heating_wire",
+        "total_length_mm": 46.0613,
+        "segment_count": 10,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 43,
+        "net_name": "/K1",
+        "total_length_mm": 6.6569,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 41,
+        "net_name": "/K2",
+        "total_length_mm": 7.7022,
+        "segment_count": 3,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 40,
+        "net_name": "/K3",
+        "total_length_mm": 9.4493,
+        "segment_count": 4,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 42,
+        "net_name": "/K4",
+        "total_length_mm": 11.3136,
+        "segment_count": 4,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 37,
+        "net_name": "/RES",
+        "total_length_mm": 6.7351,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 38,
+        "net_name": "/SPI1_CS",
+        "total_length_mm": 15.1919,
+        "segment_count": 8,
+        "via_count": 1,
+        "layers": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 44,
+        "net_name": "/SPI1_MOSI",
+        "total_length_mm": 11.4804,
+        "segment_count": 4,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 45,
+        "net_name": "/SPI1_SCK",
+        "total_length_mm": 12.8446,
+        "segment_count": 5,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 32,
+        "net_name": "/SPI2_CS",
+        "total_length_mm": 12.8018,
+        "segment_count": 7,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 35,
+        "net_name": "/SPI2_MISO",
+        "total_length_mm": 12.69,
+        "segment_count": 3,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 34,
+        "net_name": "/SPI2_MOSI",
+        "total_length_mm": 5.3615,
+        "segment_count": 4,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 33,
+        "net_name": "/SPI2_SCK",
+        "total_length_mm": 5.0276,
+        "segment_count": 4,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 13,
+        "net_name": "/SWCLK",
+        "total_length_mm": 22.1784,
+        "segment_count": 6,
+        "via_count": 1,
+        "layers": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 12,
+        "net_name": "/SWDIO",
+        "total_length_mm": 19.9155,
+        "segment_count": 5,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 1,
+        "net_name": "/VIN",
+        "total_length_mm": 71.9956,
+        "segment_count": 15,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 52,
+        "net_name": "/motor_PWM",
+        "total_length_mm": 48.1939,
+        "segment_count": 17,
+        "via_count": 2,
+        "layers": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 2,
+        "net_name": "GND",
+        "total_length_mm": 122.7956,
+        "segment_count": 178,
+        "via_count": 51,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 57,
+        "net_name": "Net-(C26-Pad1)",
+        "total_length_mm": 6.5381,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 36,
+        "net_name": "Net-(D2-A)",
+        "total_length_mm": 7.3087,
+        "segment_count": 4,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 9,
+        "net_name": "Net-(D2-K)",
+        "total_length_mm": 1.7335,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 11,
+        "net_name": "Net-(D3-K)",
+        "total_length_mm": 2.0511,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 53,
+        "net_name": "Net-(Q1-D)",
+        "total_length_mm": 35.064,
+        "segment_count": 10,
+        "via_count": 0,
+        "layers": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 50,
+        "net_name": "Net-(Q1-G)",
+        "total_length_mm": 2.7799,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 49,
+        "net_name": "Net-(Q1-S)",
+        "total_length_mm": 3.8453,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 61,
+        "net_name": "Net-(Q2-G)",
+        "total_length_mm": 29.7031,
+        "segment_count": 6,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 60,
+        "net_name": "Net-(Q2-T1)",
+        "total_length_mm": 21.9524,
+        "segment_count": 6,
+        "via_count": 1,
+        "layers": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 58,
+        "net_name": "Net-(Q2-T2)",
+        "total_length_mm": 8.3983,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 16,
+        "net_name": "Net-(U1-BOOT0)",
+        "total_length_mm": 2.5516,
+        "segment_count": 9,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 6,
+        "net_name": "Net-(U1-NRST)",
+        "total_length_mm": 12.3831,
+        "segment_count": 24,
+        "via_count": 2,
+        "layers": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 8,
+        "net_name": "Net-(U1-PD0)",
+        "total_length_mm": 5.9981,
+        "segment_count": 18,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 7,
+        "net_name": "Net-(U1-PD1)",
+        "total_length_mm": 8.5601,
+        "segment_count": 44,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 14,
+        "net_name": "Net-(U2-EN)",
+        "total_length_mm": 1.69,
+        "segment_count": 9,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 4,
+        "net_name": "Net-(U2-SW)",
+        "total_length_mm": 6.3514,
+        "segment_count": 20,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 3,
+        "net_name": "Net-(U2-VBST)",
+        "total_length_mm": 2.0599,
+        "segment_count": 9,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 15,
+        "net_name": "Net-(U2-VFB)",
+        "total_length_mm": 23.0937,
+        "segment_count": 6,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 31,
+        "net_name": "Net-(U3-HOLD#(IO3))",
+        "total_length_mm": 9.6382,
+        "segment_count": 4,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 30,
+        "net_name": "Net-(U3-WP#(IO2))",
+        "total_length_mm": 4.5442,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 51,
+        "net_name": "Net-(U4-OUT)",
+        "total_length_mm": 1.9528,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 63,
+        "net_name": "Net-(U6-A)",
+        "total_length_mm": 4.5574,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      {
+        "net_id": 62,
+        "net_name": "Net-(U6-MT2)",
+        "total_length_mm": 2.6858,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      }
+    ],
+    "footprints": [
+      {
+        "reference": "C1",
+        "value": "10uF/25V",
+        "footprint": "Capacitor_SMD:C_1206_3216Metric",
+        "at": [
+          77.46,
+          100.435
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C10",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          110.975,
+          98.88
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C11",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          112.605,
+          96.97
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C12",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          122.54,
+          100.24
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C13",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          119.425,
+          109.96
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C14",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          106.935,
+          106.635
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C15",
+        "value": "1uF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          108.395,
+          106.63
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C16",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          124.968,
+          110.49
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C17",
+        "value": "10uf/25V",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "at": [
+          122.05,
+          110.56
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C18",
+        "value": "2.2uF/16V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          120.81,
+          108.09
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C19",
+        "value": "2.2uF/16V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          105.47,
+          106.64
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C2",
+        "value": "10uF/25V",
+        "footprint": "Capacitor_SMD:C_1206_3216Metric",
+        "at": [
+          79.76,
+          100.43
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C20",
+        "value": "10uF/25V",
+        "footprint": "Capacitor_SMD:C_1206_3216Metric",
+        "at": [
+          82.06,
+          100.355
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C21",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          80.78,
+          124.02
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C22",
+        "value": "1uF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          80.78,
+          122.55
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C23",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          88.49,
+          145.3
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C24",
+        "value": "1000uF/35V",
+        "footprint": "PH35V1000M10X17:CAP-TH_BD10.0-P5.00-D1.0-FD",
+        "at": [
+          73.89,
+          149.88
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C25",
+        "value": "1000uF/35V",
+        "footprint": "PH35V1000M10X17:CAP-TH_BD10.0-P5.00-D1.0-FD",
+        "at": [
+          73.89,
+          138.4
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C26",
+        "value": "10nF/275V",
+        "footprint": "Capacitor_THT:C_Rect_L13.0mm_W5.0mm_P10.00mm_FKS3_FKP3_MKS4",
+        "at": [
+          101.8,
+          133.96
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C3",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          84.715,
+          101.71
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C4",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          79.24,
+          107.56
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C5",
+        "value": "22uF/10V",
+        "footprint": "Capacitor_SMD:C_1206_3216Metric",
+        "at": [
+          93.66,
+          103.135
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C6",
+        "value": "22uF/10V",
+        "footprint": "Capacitor_SMD:C_1206_3216Metric",
+        "at": [
+          91.36,
+          103.14
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C7",
+        "value": "100nF/25V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          110.185,
+          104.85
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C8",
+        "value": "15pF/50V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          103.705,
+          103.3
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "C9",
+        "value": "15pF/50V",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "at": [
+          107.265,
+          100.41
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "D1",
+        "value": "MBR20100CT_C173465",
+        "footprint": "MBR20100CT:TO-220AB-3_L10.4-W4.6-P2.54-T",
+        "at": [
+          72.01,
+          115.86
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 3
+      },
+      {
+        "reference": "D2",
+        "value": "LED",
+        "footprint": "LED_SMD:LED_0603_1608Metric",
+        "at": [
+          88.23,
+          99.73
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "D3",
+        "value": "LED",
+        "footprint": "LED_SMD:LED_0603_1608Metric",
+        "at": [
+          107.81,
+          98.87
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "D4",
+        "value": "SS34",
+        "footprint": "Diode_SMD:D_SMA",
+        "at": [
+          97.25,
+          107.31
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "J1",
+        "value": "Conn_01x04_Pin",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+        "at": [
+          138.78,
+          100.91
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 4
+      },
+      {
+        "reference": "J2",
+        "value": "Conn_01x11_Pin",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x11_P2.54mm_Vertical",
+        "at": [
+          99.568,
+          114.046
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 11
+      },
+      {
+        "reference": "L1",
+        "value": "4.7uH",
+        "footprint": "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm",
+        "at": [
+          85.605,
+          106.22
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "P1",
+        "value": "WJ127-5.0-2P",
+        "footprint": "Terminal-block:CONN-TH_2P-P5.00_CPC3703CTR",
+        "at": [
+          71.99,
+          98.3
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "P2",
+        "value": "WJ127-5.0-2P",
+        "footprint": "Terminal-block:CONN-TH_2P-P5.00_CPC3703CTR",
+        "at": [
+          71.69,
+          126.62
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "P3",
+        "value": "WJ127-5.0-2P",
+        "footprint": "Terminal-block:CONN-TH_2P-P5.00_CPC3703CTR",
+        "at": [
+          119.58,
+          150.83
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "P4",
+        "value": "WJ127-5.0-2P",
+        "footprint": "Terminal-block:CONN-TH_2P-P5.00_CPC3703CTR",
+        "at": [
+          107.43,
+          150.83
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "Q1",
+        "value": "IRFB4110PBF",
+        "footprint": "IRFB4110PBF:TO-220-3_L10.0-W4.5-P2.54-L",
+        "at": [
+          84.1,
+          132.73
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 3
+      },
+      {
+        "reference": "Q2",
+        "value": "BT138-600E_C14796",
+        "footprint": "BT138-600E:TO-220-3_L10.0-W4.5-P2.54-L",
+        "at": [
+          131.67,
+          150.42
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 3
+      },
+      {
+        "reference": "R1",
+        "value": "100K",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          75.34,
+          105.43
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R10",
+        "value": "0.001R",
+        "footprint": "Resistor_SMD:R_2512_6332Metric",
+        "at": [
+          83.89,
+          142.48
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R11",
+        "value": "10K",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          77.15,
+          123.2
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R12",
+        "value": "14D271K",
+        "footprint": "14D271K:RES-TH_L16.0-W5.1-P7.50-D0.8-S2.40",
+        "at": [
+          118.64,
+          142.9
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R13",
+        "value": "100R",
+        "footprint": "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal",
+        "at": [
+          122.41,
+          136.78
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R14",
+        "value": "330R",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "at": [
+          128.54,
+          132.49
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R15",
+        "value": "180R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          133.61,
+          113.93
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R16",
+        "value": "330R",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "at": [
+          136.8,
+          150.27
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R17",
+        "value": "10K",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          130.92,
+          113.07
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R2",
+        "value": "33.2K",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          91.694,
+          111.252
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R3",
+        "value": "10K",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          91.694,
+          109.728
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R4",
+        "value": "10K",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          115.5225,
+          96.0975
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R5",
+        "value": "180R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          84.93,
+          99.73
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R6",
+        "value": "180R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          104.99,
+          99.74
+        ],
+        "rotation": -90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R7",
+        "value": "10K",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          135.96,
+          108.8
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R8",
+        "value": "10K",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          134.5,
+          108.8
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "R9",
+        "value": "10R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "at": [
+          80.33,
+          130.14
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 2
+      },
+      {
+        "reference": "REF**",
+        "value": "MountingHole_4.3mm_M4",
+        "footprint": "MountingHole:MountingHole_4.3mm_M4",
+        "at": [
+          85.71,
+          117.34
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 1
+      },
+      {
+        "reference": "REF**",
+        "value": "MountingHole_4.3mm_M4",
+        "footprint": "MountingHole:MountingHole_4.3mm_M4",
+        "at": [
+          117.57,
+          125.72
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 1
+      },
+      {
+        "reference": "TP1",
+        "value": "NRST",
+        "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+        "at": [
+          102.49,
+          108.51
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 1
+      },
+      {
+        "reference": "TP2",
+        "value": "3.3V",
+        "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+        "at": [
+          99.568,
+          103.886
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 1
+      },
+      {
+        "reference": "TP3",
+        "value": "GND",
+        "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+        "at": [
+          96.4,
+          98.25
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 1
+      },
+      {
+        "reference": "U1",
+        "value": "STM32F103C8Tx",
+        "footprint": "Package_QFP:LQFP-48_7x7mm_P0.5mm",
+        "at": [
+          116.1725,
+          103.61
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 48
+      },
+      {
+        "reference": "U2",
+        "value": "TPS562201DDCR",
+        "footprint": "TPS562201DDCR:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+        "at": [
+          79.04,
+          104.88
+        ],
+        "rotation": 0.0,
+        "layer": "F.Cu",
+        "pad_count": 6
+      },
+      {
+        "reference": "U3",
+        "value": "GD25Q16ESIG",
+        "footprint": "GD25Q16ESIG:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL",
+        "at": [
+          128.778,
+          106.68
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 8
+      },
+      {
+        "reference": "U4",
+        "value": "UCC27517DBVR",
+        "footprint": "UCC27517DBVR:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+        "at": [
+          78.49,
+          126.89
+        ],
+        "rotation": 90.0,
+        "layer": "F.Cu",
+        "pad_count": 5
+      },
+      {
+        "reference": "U5",
+        "value": "INA181A2IDBVR",
+        "footprint": "INA181A2IDBVR:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+        "at": [
+          88.01,
+          142.6
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 6
+      },
+      {
+        "reference": "U6",
+        "value": "CT3063",
+        "footprint": "CT3063:SOP-6_L7.1-W6.5-P2.54-LS10.1-BL",
+        "at": [
+          131.1,
+          124.1
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 6
+      },
+      {
+        "reference": "Y1",
+        "value": "8Mhz/12pF",
+        "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+        "at": [
+          107.075,
+          103.27
+        ],
+        "rotation": 180.0,
+        "layer": "F.Cu",
+        "pad_count": 4
+      }
+    ]
+  },
+  "schematic_net_index": {
+    "+3V3": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "ADC1_IN3": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "DC": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "ERROR_LED": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "GND": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "Heating_wire": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "K1": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "K2": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "K3": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "K4": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "RES": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "SPI1_CS": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "SPI1_MOSI": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "SPI1_SCK": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "SPI2_CS": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "SPI2_MISO": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "SPI2_MOSI": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "SPI2_SCK": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "SWCLK": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "SWDIO": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "VIN": [
+      "hot-air-reflow.kicad_sch"
+    ],
+    "motor_PWM": [
+      "hot-air-reflow.kicad_sch"
+    ]
+  },
+  "schematic_net_index_note": "Label/global_label/power Value → sheet names. Not full connectivity."
+}

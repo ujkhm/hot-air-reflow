@@ -1,0 +1,1800 @@
+{
+  "generated_at": "2026-10-25T15:47:57.732644+00:00",
+  "pcb_mtime": "2026-10-25T23:42:12",
+  "sch_mtime": "2026-10-25T23:35:09",
+  "board_mm": {
+    "x0": 66.5,
+    "y0": 92.5,
+    "x1": 131.25,
+    "y1": 142.5
+  },
+  "stackup_note": "file has no stackup; copper layers taken from the (layers) list",
+  "copper_layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "reference_nets": [
+    "GND"
+  ],
+  "footprints": [
+    {
+      "reference": "C1",
+      "value": "10uF/25V",
+      "at": [
+        76.7,
+        130.575
+      ]
+    },
+    {
+      "reference": "C10",
+      "value": "100nF/25V",
+      "at": [
+        110.215,
+        129.02
+      ]
+    },
+    {
+      "reference": "C11",
+      "value": "100nF/25V",
+      "at": [
+        111.845,
+        127.11
+      ]
+    },
+    {
+      "reference": "C12",
+      "value": "100nF/25V",
+      "at": [
+        121.78,
+        130.38
+      ]
+    },
+    {
+      "reference": "C13",
+      "value": "100nF/25V",
+      "at": [
+        118.665,
+        140.1
+      ]
+    },
+    {
+      "reference": "C14",
+      "value": "100nF/25V",
+      "at": [
+        106.175,
+        136.775
+      ]
+    },
+    {
+      "reference": "C15",
+      "value": "1uF/25V",
+      "at": [
+        107.635,
+        136.77
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "10uF/25V",
+      "at": [
+        79.0,
+        130.57
+      ]
+    },
+    {
+      "reference": "C3",
+      "value": "100nF/25V",
+      "at": [
+        81.74,
+        131.9
+      ]
+    },
+    {
+      "reference": "C4",
+      "value": "100nF/25V",
+      "at": [
+        78.48,
+        137.7
+      ]
+    },
+    {
+      "reference": "C5",
+      "value": "22uF/10V",
+      "at": [
+        92.9,
+        133.275
+      ]
+    },
+    {
+      "reference": "C6",
+      "value": "22uF/10V",
+      "at": [
+        90.6,
+        133.28
+      ]
+    },
+    {
+      "reference": "C7",
+      "value": "100nF/25V",
+      "at": [
+        109.425,
+        134.99
+      ]
+    },
+    {
+      "reference": "C8",
+      "value": "15pF/50V",
+      "at": [
+        102.945,
+        133.44
+      ]
+    },
+    {
+      "reference": "C9",
+      "value": "15pF/50V",
+      "at": [
+        106.505,
+        130.55
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "SS14",
+      "at": [
+        96.49,
+        137.45
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "LED",
+      "at": [
+        86.91,
+        129.47
+      ]
+    },
+    {
+      "reference": "D3",
+      "value": "LED",
+      "at": [
+        107.05,
+        129.01
+      ]
+    },
+    {
+      "reference": "J1",
+      "value": "Conn_01x04_Pin",
+      "at": [
+        127.47,
+        131.73
+      ]
+    },
+    {
+      "reference": "L1",
+      "value": "4.7uH",
+      "at": [
+        84.845,
+        136.36
+      ]
+    },
+    {
+      "reference": "P1",
+      "value": "WJ127-5.0-2P",
+      "at": [
+        70.97,
+        129.02
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "100K",
+      "at": [
+        74.58,
+        135.57
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "33.2K",
+      "at": [
+        90.14,
+        138.75
+      ]
+    },
+    {
+      "reference": "R3",
+      "value": "10K",
+      "at": [
+        90.88,
+        140.96
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "10K",
+      "at": [
+        114.7625,
+        126.2375
+      ]
+    },
+    {
+      "reference": "R5",
+      "value": "220R",
+      "at": [
+        82.99,
+        129.44
+      ]
+    },
+    {
+      "reference": "R6",
+      "value": "220R",
+      "at": [
+        104.23,
+        129.88
+      ]
+    },
+    {
+      "reference": "TP1",
+      "value": "NRST",
+      "at": [
+        102.9125,
+        138.2775
+      ]
+    },
+    {
+      "reference": "TP2",
+      "value": "3.3V",
+      "at": [
+        95.56,
+        134.19
+      ]
+    },
+    {
+      "reference": "TP3",
+      "value": "GND",
+      "at": [
+        95.64,
+        128.39
+      ]
+    },
+    {
+      "reference": "U1",
+      "value": "STM32F103C8Tx",
+      "at": [
+        115.4125,
+        133.75
+      ]
+    },
+    {
+      "reference": "U2",
+      "value": "TPS562201DDCR",
+      "at": [
+        78.28,
+        135.02
+      ]
+    },
+    {
+      "reference": "Y1",
+      "value": "8Mhz/12pF",
+      "at": [
+        106.315,
+        133.41
+      ]
+    }
+  ],
+  "schematic": {
+    "label_index": {
+      "+3V3": [
+        "hot-air-reflow.kicad_sch"
+      ],
+      "DBG_3.3V": [
+        "hot-air-reflow.kicad_sch"
+      ],
+      "ERROR_LED": [
+        "hot-air-reflow.kicad_sch"
+      ],
+      "GND": [
+        "hot-air-reflow.kicad_sch"
+      ],
+      "SWCLK": [
+        "hot-air-reflow.kicad_sch"
+      ],
+      "SWDIO": [
+        "hot-air-reflow.kicad_sch"
+      ]
+    },
+    "only_in_schematic": [],
+    "only_on_pcb": [],
+    "value_mismatch": [],
+    "part_count": 33
+  },
+  "unrouted_named_nets": [
+    "Net-(U2-VIN)"
+  ],
+  "unconnected_pin_count": 32,
+  "unconnected_pins": [
+    "unconnected-(U1-PA0-Pad10)",
+    "unconnected-(U1-PA1-Pad11)",
+    "unconnected-(U1-PA10-Pad31)",
+    "unconnected-(U1-PA11-Pad32)",
+    "unconnected-(U1-PA12-Pad33)",
+    "unconnected-(U1-PA15-Pad38)",
+    "unconnected-(U1-PA2-Pad12)",
+    "unconnected-(U1-PA3-Pad13)",
+    "unconnected-(U1-PA4-Pad14)",
+    "unconnected-(U1-PA5-Pad15)",
+    "unconnected-(U1-PA6-Pad16)",
+    "unconnected-(U1-PA7-Pad17)",
+    "unconnected-(U1-PA8-Pad29)",
+    "unconnected-(U1-PA9-Pad30)",
+    "unconnected-(U1-PB0-Pad18)",
+    "unconnected-(U1-PB1-Pad19)",
+    "unconnected-(U1-PB10-Pad21)",
+    "unconnected-(U1-PB11-Pad22)",
+    "unconnected-(U1-PB12-Pad25)",
+    "unconnected-(U1-PB13-Pad26)",
+    "unconnected-(U1-PB14-Pad27)",
+    "unconnected-(U1-PB15-Pad28)",
+    "unconnected-(U1-PB2-Pad20)",
+    "unconnected-(U1-PB3-Pad39)",
+    "unconnected-(U1-PB4-Pad40)",
+    "unconnected-(U1-PB5-Pad41)",
+    "unconnected-(U1-PB6-Pad42)",
+    "unconnected-(U1-PB7-Pad43)",
+    "unconnected-(U1-PB8-Pad45)",
+    "unconnected-(U1-PB9-Pad46)",
+    "unconnected-(U1-PC14-Pad3)",
+    "unconnected-(U1-PC15-Pad4)"
+  ],
+  "return_paths": [
+    {
+      "net": "/SWCLK",
+      "status": "fail",
+      "length_mm": 10.812,
+      "coverage_pct": 9.23,
+      "dominant": "GND",
+      "notes": "Primary ref plane 0% covered (GND)",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → B.Cu→ref F.Cu(GND) → B.Cu→ref F.Cu(GND) → B.Cu→ref F.Cu(GND) → B.Cu→ref F.Cu(GND) → B.Cu→ref F.Cu(GND) → B.Cu→ref F.Cu(GND) → B.Cu→ref F.Cu(GND) → B.Cu→ref F.Cu(GND) → B.Cu→ref F.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 0.109,
+        "primary_pct": 0.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          118.247035,
+          129.162516
+        ],
+        "end": [
+          118.2936313304191,
+          129.0639962026747
+        ],
+        "status": "fail"
+      }
+    },
+    {
+      "net": "/SWDIO",
+      "status": "fail",
+      "length_mm": 8.8353,
+      "coverage_pct": 83.39,
+      "dominant": "GND",
+      "notes": "Primary ref plane 0% covered (GND)",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 0.78,
+        "primary_pct": 0.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          126.69,
+          134.27
+        ],
+        "end": [
+          127.47,
+          134.27
+        ],
+        "status": "fail"
+      }
+    },
+    {
+      "net": "Net-(U1-NRST)",
+      "status": "fail",
+      "length_mm": 10.0209,
+      "coverage_pct": 37.25,
+      "dominant": "GND",
+      "notes": "Primary ref plane 0% covered (GND)",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → B.Cu→ref F.Cu(GND) → B.Cu→ref F.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 0.7058,
+        "primary_pct": 0.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          108.5925,
+          134.2675
+        ],
+        "end": [
+          109.298254,
+          134.2675
+        ],
+        "status": "fail"
+      }
+    },
+    {
+      "net": "Net-(U2-SW)",
+      "status": "fail",
+      "length_mm": 6.3513,
+      "coverage_pct": 29.07,
+      "dominant": "GND",
+      "notes": "Primary ref plane 0% covered (GND)",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 0.0348,
+        "primary_pct": 0.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          80.45,
+          134.91
+        ],
+        "end": [
+          80.484776,
+          134.910544
+        ],
+        "status": "fail"
+      }
+    },
+    {
+      "net": "+3V3",
+      "status": "pass",
+      "length_mm": 11.3943,
+      "coverage_pct": 100.0,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 100% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 1.0568,
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          88.317243,
+          135.612757
+        ],
+        "end": [
+          87.57,
+          136.36
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "net": "/DBG_3.3V",
+      "status": "pass",
+      "length_mm": 97.1964,
+      "coverage_pct": 91.11,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 91% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 0.6521,
+        "primary_pct": 0.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          108.096135,
+          135.533866
+        ],
+        "end": [
+          107.635,
+          135.995
+        ],
+        "status": "fail"
+      }
+    },
+    {
+      "net": "/ERROR_LED",
+      "status": "pass",
+      "length_mm": 4.4439,
+      "coverage_pct": 100.0,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 100% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 3.5214,
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          110.3275,
+          131.5
+        ],
+        "end": [
+          107.8375,
+          129.01
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "net": "Net-(D2-K)",
+      "status": "pass",
+      "length_mm": 2.3159,
+      "coverage_pct": 100.0,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 100% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 2.2351,
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          86.1225,
+          129.47
+        ],
+        "end": [
+          83.887426,
+          129.47
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "net": "Net-(D3-K)",
+      "status": "pass",
+      "length_mm": 2.0511,
+      "coverage_pct": 100.0,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 100% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 1.9875,
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          106.2625,
+          129.01
+        ],
+        "end": [
+          104.275,
+          129.01
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "net": "Net-(U1-BOOT0)",
+      "status": "pass",
+      "length_mm": 2.5516,
+      "coverage_pct": 100.0,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 100% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 2.2836,
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          114.6625,
+          127.303921
+        ],
+        "end": [
+          114.6625,
+          129.5875
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "net": "Net-(U1-PD0)",
+      "status": "pass",
+      "length_mm": 5.9976,
+      "coverage_pct": 100.0,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 100% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 1.6841,
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          107.28,
+          130.55
+        ],
+        "end": [
+          107.28,
+          132.234081
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "net": "Net-(U1-PD1)",
+      "status": "pass",
+      "length_mm": 8.5604,
+      "coverage_pct": 100.0,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 100% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 0.0641,
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          106.162592,
+          133.596912
+        ],
+        "end": [
+          106.22296,
+          133.575226
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "net": "Net-(U2-EN)",
+      "status": "pass",
+      "length_mm": 1.69,
+      "coverage_pct": 100.0,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 100% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 0.0884,
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          75.405,
+          135.57
+        ],
+        "end": [
+          75.467495,
+          135.507505
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "net": "Net-(U2-VBST)",
+      "status": "pass",
+      "length_mm": 2.0601,
+      "coverage_pct": 100.0,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 100% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 0.0793,
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          77.648927,
+          137.643926
+        ],
+        "end": [
+          77.705,
+          137.7
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "net": "Net-(U2-VFB)",
+      "status": "pass",
+      "length_mm": 23.4182,
+      "coverage_pct": 100.0,
+      "dominant": "GND",
+      "notes": "Length-weighted primary ref 100% covered",
+      "routing_pattern": "F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND) → F.Cu→ref B.Cu(GND)",
+      "worst": {
+        "layer": "F.Cu",
+        "length_mm": 1.1798,
+        "primary_pct": 100.0,
+        "coplanar_pct": 0.0,
+        "start": [
+          90.14,
+          139.575
+        ],
+        "end": [
+          90.14,
+          140.754792
+        ],
+        "status": "pass"
+      }
+    }
+  ],
+  "stock_power_before_alias": [],
+  "stock_judgments": [
+    {
+      "id": "auto_named_nets_in_region",
+      "category": "circuit_topology",
+      "confidence": "medium",
+      "conclusion": "Region has 10 KiCad auto-named net(s) (no user net label). Explained via pin-neighborhood walks: Net-(U1-BOOT0), Net-(U1-NRST), Net-(U1-PD0), Net-(U1-PD1), Net-(U2-EN), Net-(U2-SW), Net-(U2-VBST), Net-(U2-VFB); not yet attached to a walked IC pin: Net-(D2-K), Net-(D3-K)."
+    },
+    {
+      "id": "fpga_ug483_pds_U1",
+      "category": "fpga_pds",
+      "confidence": "medium",
+      "conclusion": "U1 (XC7A35T-2CSG325C): UG483 Table 2-2 PCB capacitor count needs review — VCCINT VCCINT 100 µF, VCCINT VCCINT 4.7 µF, VCCINT VCCINT 0.47 µF, VCCBRAM VCCBRAM 47 µF, VCCBRAM VCCBRAM 0.47 µF, VCCAUX VCCAUX 47 µF, VCCAUX VCCAUX 4.7 µF, VCCAUX VCCAUX 0.47 µF within 51.0 mm (toolchain geometry; confirm nets and VCCO bank count)."
+    }
+  ],
+  "bucks_after_vfb_alias": [
+    "U2"
+  ],
+  "u2_pads": [
+    {
+      "pad": "1",
+      "net": "GND",
+      "at": [
+        79.61,
+        135.86
+      ]
+    },
+    {
+      "pad": "2",
+      "net": "Net-(U2-SW)",
+      "at": [
+        79.61,
+        134.91
+      ]
+    },
+    {
+      "pad": "3",
+      "net": "Net-(U2-VIN)",
+      "at": [
+        79.61,
+        133.96
+      ]
+    },
+    {
+      "pad": "4",
+      "net": "Net-(U2-FB)",
+      "at": [
+        76.91,
+        133.96
+      ]
+    },
+    {
+      "pad": "5",
+      "net": "Net-(U2-EN)",
+      "at": [
+        76.91,
+        134.91
+      ]
+    },
+    {
+      "pad": "6",
+      "net": "Net-(U2-BST)",
+      "at": [
+        76.91,
+        135.86
+      ]
+    }
+  ],
+  "power_layout": [
+    {
+      "ic_reference": "U2",
+      "ic_value": "TPS562201DDCR",
+      "overall_status": "pass",
+      "sw_fb_status": "pass",
+      "sw_fb_notes": "2.07 mm >= 2.0 mm via primary_edge:pad; excluded 24 leftover SW/FB trace(s) (inside pad/pour or <0.12 mm stub)",
+      "source": "toolchain",
+      "in_region": true,
+      "sw_net": "Net-(U2-SW)",
+      "fb_net": "Net-(U2-FB)",
+      "vin_net": "Net-(U2-VIN)",
+      "switch_alias": "SW",
+      "sw_copper_detected": true,
+      "sw_copper_source": "pour_segments",
+      "sw_zone_count": 0,
+      "sw_wide_trace_count": 11,
+      "sw_copper_note": "SW copper detected as 11 uniform 0.6 mm F.Cu segment(s) (pour-like geometry). Saved file has no (zone Net-(U2-SW)) record — KiCad UI may show a pour polygon that is not yet written as a zone entry; Ctrl+S and Fill Zone, then re-run analysis.; excluded 24 leftover SW/FB trace(s) from SI geometry",
+      "sw_fb_min_distance_mm": 2.07,
+      "sw_fb_source": "primary_edge:pad",
+      "sw_fb_package_limited": false,
+      "sw_fb_ic_pad_edge_mm": 1.6498,
+      "sw_fb_ic_pad_center_mm": 2.8623,
+      "leftover_would_have_driven_si": false,
+      "vin_cap_status": "pass",
+      "vin_cap_notes": "2.47 mm <= 4.0 mm"
+    }
+  ],
+  "buck_extra": [
+    {
+      "source": "toolchain",
+      "ic_reference": "U2",
+      "boot_net": "Net-(U2-BST)",
+      "boot_cap": {
+        "reference": "C4",
+        "value": "100nF/25V",
+        "pad_at_mm": [
+          77.705,
+          137.7
+        ],
+        "distance_mm": 2.004,
+        "topology": "direct_capacitor",
+        "path_text": "Net-(U2-BST) — C4(100nF/25V) — Net-(U2-SW)",
+        "series_zero_ohm": [],
+        "intermediate_auto_nets": []
+      },
+      "boot_cap_distance_mm": 2.004,
+      "boot_cap_status": "pass",
+      "boot_cap_notes": "2.00 mm <= 3.0 mm | Net-(U2-BST) — C4(100nF/25V) — Net-(U2-SW); C4-to-SW node (pour+L pad) 0.94 mm; Default class 0.20 mm.",
+      "boot_cap_thresholds_mm": {
+        "pass_max": 3.0,
+        "warn_max": 5.0
+      },
+      "boot_to_sw_copper_mm": 0.94,
+      "boot_to_sw_pin_mm": 3.378,
+      "boot_drc_clearance_mm": 0.2,
+      "boot_drc_limited": false,
+      "boot_opposite_side_of_ic": false,
+      "boot_package_limited": false,
+      "boot_drc_notes": "C4-to-SW node (pour+L pad) 0.94 mm; Default class 0.20 mm.",
+      "sw_length_used_mm": 3.0909,
+      "sw_length_kind": "wide_trace",
+      "sw_length_status": "warn",
+      "sw_length_notes": "3.09 mm (target <= 3.0 mm)",
+      "sw_length_thresholds_mm": {
+        "pass_max": 3.0,
+        "warn_max": 6.0
+      },
+      "gnd_via_count_near_ic": 2,
+      "thermal_via_status": "warn",
+      "thermal_via_notes": "only 2 GND via(s) nearby; consider more thermal/stitching vias",
+      "thermal_via_search_radius_mm": 2.5,
+      "overall_status": "warn"
+    }
+  ],
+  "mlcc": {
+    "banks": [
+      {
+        "ic": "U2",
+        "role": "VIN",
+        "net": "Net-(U2-VIN)",
+        "vdc": null,
+        "vdc_source": "ic_waveform_default",
+        "c_nom_uf": null,
+        "c_eff_uf": null,
+        "minimum_uf": null,
+        "status": "info",
+        "notes": "3.07 uF effective (no datasheet CIN/COUT min); class2_v1 7.66 uF, used 3.07 uF",
+        "caps": []
+      },
+      {
+        "ic": "U2",
+        "role": "VOUT",
+        "net": "+3V3",
+        "vdc": null,
+        "vdc_source": "net_label",
+        "c_nom_uf": null,
+        "c_eff_uf": null,
+        "minimum_uf": null,
+        "status": "info",
+        "notes": "35.68 uF effective (no datasheet CIN/COUT min)",
+        "caps": []
+      }
+    ],
+    "capacitors": [
+      {
+        "reference": "C11",
+        "value": "100nF/25V",
+        "net": "/DBG_3.3V",
+        "vdc": 3.3,
+        "c_nom_uf": 0.1,
+        "c_eff_uf": 0.0998,
+        "package": "0603",
+        "status": null
+      },
+      {
+        "reference": "C1",
+        "value": "10uF/25V",
+        "net": "Net-(U2-VIN)",
+        "vdc": null,
+        "c_nom_uf": 10.0,
+        "c_eff_uf": 10.0,
+        "package": "1206",
+        "status": null
+      },
+      {
+        "reference": "C13",
+        "value": "100nF/25V",
+        "net": "/DBG_3.3V",
+        "vdc": 3.3,
+        "c_nom_uf": 0.1,
+        "c_eff_uf": 0.0998,
+        "package": "0603",
+        "status": null
+      },
+      {
+        "reference": "C6",
+        "value": "22uF/10V",
+        "net": "+3V3",
+        "vdc": 3.0,
+        "c_nom_uf": 22.0,
+        "c_eff_uf": 17.839,
+        "package": "1206",
+        "status": null
+      },
+      {
+        "reference": "C14",
+        "value": "100nF/25V",
+        "net": "/DBG_3.3V",
+        "vdc": 3.3,
+        "c_nom_uf": 0.1,
+        "c_eff_uf": 0.0998,
+        "package": "0603",
+        "status": null
+      },
+      {
+        "reference": "C3",
+        "value": "100nF/25V",
+        "net": "Net-(U2-VIN)",
+        "vdc": null,
+        "c_nom_uf": 0.1,
+        "c_eff_uf": 0.1,
+        "package": "0603",
+        "status": null
+      },
+      {
+        "reference": "C5",
+        "value": "22uF/10V",
+        "net": "+3V3",
+        "vdc": 3.0,
+        "c_nom_uf": 22.0,
+        "c_eff_uf": 17.839,
+        "package": "1206",
+        "status": null
+      },
+      {
+        "reference": "C8",
+        "value": "15pF/50V",
+        "net": "Net-(U1-PD1)",
+        "vdc": null,
+        "c_nom_uf": 0.0,
+        "c_eff_uf": 0.0,
+        "package": "0603",
+        "status": null
+      },
+      {
+        "reference": "C2",
+        "value": "10uF/25V",
+        "net": "Net-(U2-VIN)",
+        "vdc": null,
+        "c_nom_uf": 10.0,
+        "c_eff_uf": 10.0,
+        "package": "1206",
+        "status": null
+      },
+      {
+        "reference": "C10",
+        "value": "100nF/25V",
+        "net": "/DBG_3.3V",
+        "vdc": 3.3,
+        "c_nom_uf": 0.1,
+        "c_eff_uf": 0.0998,
+        "package": "0603",
+        "status": null
+      },
+      {
+        "reference": "C12",
+        "value": "100nF/25V",
+        "net": "/DBG_3.3V",
+        "vdc": 3.3,
+        "c_nom_uf": 0.1,
+        "c_eff_uf": 0.0998,
+        "package": "0603",
+        "status": null
+      },
+      {
+        "reference": "C9",
+        "value": "15pF/50V",
+        "net": "Net-(U1-PD0)",
+        "vdc": null,
+        "c_nom_uf": 0.0,
+        "c_eff_uf": 0.0,
+        "package": "0603",
+        "status": null
+      },
+      {
+        "reference": "C15",
+        "value": "1uF/25V",
+        "net": "/DBG_3.3V",
+        "vdc": 3.3,
+        "c_nom_uf": 1.0,
+        "c_eff_uf": 0.971,
+        "package": "0603",
+        "status": null
+      },
+      {
+        "reference": "C7",
+        "value": "100nF/25V",
+        "net": "Net-(U1-NRST)",
+        "vdc": null,
+        "c_nom_uf": 0.1,
+        "c_eff_uf": 0.1,
+        "package": "0603",
+        "status": null
+      }
+    ],
+    "keys": [
+      "banks",
+      "capacitor_count",
+      "capacitors",
+      "catalog_verified",
+      "limitations",
+      "model_id",
+      "overall_status",
+      "source"
+    ]
+  },
+  "circuits": [
+    {
+      "source": "toolchain",
+      "ic_reference": "U2",
+      "ic_value": "TPS562201DDCR",
+      "pin_nets": {
+        "PGND": "GND",
+        "SW": "Net-(U2-SW)",
+        "VIN": "Net-(U2-VIN)",
+        "FB": "Net-(U2-FB)",
+        "EN": "Net-(U2-EN)",
+        "BST": "Net-(U2-BST)",
+        "VOUT": "+3V3",
+        "BOOT": "Net-(U2-BST)"
+      },
+      "boot_path": {
+        "reference": "C4",
+        "value": "100nF/25V",
+        "kind": "capacitor",
+        "pad_at_mm": [
+          79.25500000000001,
+          137.7
+        ],
+        "distance_mm": 2.004,
+        "topology": "direct_capacitor",
+        "path_text": "Net-(U2-BST) — C4(100nF/25V/capacitor) — Net-(U2-SW)",
+        "series_zero_ohm": [],
+        "series_zero_ohm_values": [],
+        "intermediate_auto_nets": [],
+        "jumper_distance_from_boot_pad_mm": null
+      },
+      "fb_divider": {
+        "fb_net": "Net-(U2-FB)",
+        "resistors": [
+          {
+            "reference": "R2",
+            "value": "33.2K",
+            "kind": "resistor",
+            "net_a": "+3V3",
+            "net_b": "Net-(U2-FB)",
+            "at_mm": [
+              90.14,
+              138.75
+            ],
+            "pads": [
+              {
+                "pad": "1",
+                "net_name": "+3V3",
+                "at_mm": [
+                  90.14,
+                  139.575
+                ]
+              },
+              {
+                "pad": "2",
+                "net_name": "Net-(U2-FB)",
+                "at_mm": [
+                  90.14,
+                  137.925
+                ]
+              }
+            ]
+          },
+          {
+            "reference": "R3",
+            "value": "10K",
+            "kind": "resistor",
+            "net_a": "Net-(U2-FB)",
+            "net_b": "GND",
+            "at_mm": [
+              90.88,
+              140.96
+            ],
+            "pads": [
+              {
+                "pad": "1",
+                "net_name": "Net-(U2-FB)",
+                "at_mm": [
+                  90.05499999999999,
+                  140.96
+                ]
+              },
+              {
+                "pad": "2",
+                "net_name": "GND",
+                "at_mm": [
+                  91.705,
+                  140.96
+                ]
+              }
+            ]
+          }
+        ],
+        "capacitors": [],
+        "gnd_leg": [
+          {
+            "reference": "R3",
+            "value": "10K",
+            "kind": "resistor",
+            "net_a": "Net-(U2-FB)",
+            "net_b": "GND",
+            "at_mm": [
+              90.88,
+              140.96
+            ],
+            "pads": [
+              {
+                "pad": "1",
+                "net_name": "Net-(U2-FB)",
+                "at_mm": [
+                  90.05499999999999,
+                  140.96
+                ]
+              },
+              {
+                "pad": "2",
+                "net_name": "GND",
+                "at_mm": [
+                  91.705,
+                  140.96
+                ]
+              }
+            ]
+          }
+        ],
+        "auto_named_nets": []
+      },
+      "pin_neighborhoods": {
+        "BOOT": {
+          "seed_net": "Net-(U2-BST)",
+          "reached_nets": [
+            "Net-(U2-BST)"
+          ],
+          "auto_named_nets": [],
+          "parts": [
+            {
+              "reference": "C4",
+              "value": "100nF/25V",
+              "kind": "capacitor",
+              "net_a": "Net-(U2-SW)",
+              "net_b": "Net-(U2-BST)",
+              "at_mm": [
+                78.48,
+                137.7
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "Net-(U2-SW)",
+                  "at_mm": [
+                    79.25500000000001,
+                    137.7
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "Net-(U2-BST)",
+                  "at_mm": [
+                    77.705,
+                    137.7
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "SW": {
+          "seed_net": "Net-(U2-SW)",
+          "reached_nets": [
+            "Net-(U2-SW)"
+          ],
+          "auto_named_nets": [],
+          "parts": [
+            {
+              "reference": "L1",
+              "value": "4.7uH",
+              "kind": "inductor",
+              "net_a": "Net-(U2-SW)",
+              "net_b": "+3V3",
+              "at_mm": [
+                84.845,
+                136.36
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "Net-(U2-SW)",
+                  "at_mm": [
+                    82.12,
+                    136.36
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "+3V3",
+                  "at_mm": [
+                    87.57,
+                    136.36
+                  ]
+                }
+              ]
+            },
+            {
+              "reference": "C4",
+              "value": "100nF/25V",
+              "kind": "capacitor",
+              "net_a": "Net-(U2-SW)",
+              "net_b": "Net-(U2-BST)",
+              "at_mm": [
+                78.48,
+                137.7
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "Net-(U2-SW)",
+                  "at_mm": [
+                    79.25500000000001,
+                    137.7
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "Net-(U2-BST)",
+                  "at_mm": [
+                    77.705,
+                    137.7
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "FB": {
+          "seed_net": "Net-(U2-FB)",
+          "reached_nets": [
+            "Net-(U2-FB)"
+          ],
+          "auto_named_nets": [],
+          "parts": [
+            {
+              "reference": "R2",
+              "value": "33.2K",
+              "kind": "resistor",
+              "net_a": "+3V3",
+              "net_b": "Net-(U2-FB)",
+              "at_mm": [
+                90.14,
+                138.75
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "+3V3",
+                  "at_mm": [
+                    90.14,
+                    139.575
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "Net-(U2-FB)",
+                  "at_mm": [
+                    90.14,
+                    137.925
+                  ]
+                }
+              ]
+            },
+            {
+              "reference": "R3",
+              "value": "10K",
+              "kind": "resistor",
+              "net_a": "Net-(U2-FB)",
+              "net_b": "GND",
+              "at_mm": [
+                90.88,
+                140.96
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "Net-(U2-FB)",
+                  "at_mm": [
+                    90.05499999999999,
+                    140.96
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "GND",
+                  "at_mm": [
+                    91.705,
+                    140.96
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "VIN": {
+          "seed_net": "Net-(U2-VIN)",
+          "reached_nets": [
+            "Net-(U2-VIN)"
+          ],
+          "auto_named_nets": [],
+          "parts": [
+            {
+              "reference": "C1",
+              "value": "10uF/25V",
+              "kind": "capacitor",
+              "net_a": "Net-(U2-VIN)",
+              "net_b": "GND",
+              "at_mm": [
+                76.7,
+                130.575
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "Net-(U2-VIN)",
+                  "at_mm": [
+                    76.7,
+                    129.1
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "GND",
+                  "at_mm": [
+                    76.7,
+                    132.04999999999998
+                  ]
+                }
+              ]
+            },
+            {
+              "reference": "C3",
+              "value": "100nF/25V",
+              "kind": "capacitor",
+              "net_a": "Net-(U2-VIN)",
+              "net_b": "GND",
+              "at_mm": [
+                81.74,
+                131.9
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "Net-(U2-VIN)",
+                  "at_mm": [
+                    80.96499999999999,
+                    131.9
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "GND",
+                  "at_mm": [
+                    82.515,
+                    131.9
+                  ]
+                }
+              ]
+            },
+            {
+              "reference": "P1",
+              "value": "WJ127-5.0-2P",
+              "kind": "other",
+              "net_a": "Net-(U2-VIN)",
+              "net_b": "GND",
+              "at_mm": [
+                70.97,
+                129.02
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "Net-(U2-VIN)",
+                  "at_mm": [
+                    70.85,
+                    126.79
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "GND",
+                  "at_mm": [
+                    70.85,
+                    131.8
+                  ]
+                }
+              ]
+            },
+            {
+              "reference": "R1",
+              "value": "100K",
+              "kind": "resistor",
+              "net_a": "Net-(U2-VIN)",
+              "net_b": "Net-(U2-EN)",
+              "at_mm": [
+                74.58,
+                135.57
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "Net-(U2-VIN)",
+                  "at_mm": [
+                    73.755,
+                    135.57
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "Net-(U2-EN)",
+                  "at_mm": [
+                    75.405,
+                    135.57
+                  ]
+                }
+              ]
+            },
+            {
+              "reference": "C2",
+              "value": "10uF/25V",
+              "kind": "capacitor",
+              "net_a": "Net-(U2-VIN)",
+              "net_b": "GND",
+              "at_mm": [
+                79.0,
+                130.57
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "Net-(U2-VIN)",
+                  "at_mm": [
+                    79.0,
+                    129.095
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "GND",
+                  "at_mm": [
+                    79.0,
+                    132.045
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "EN": {
+          "seed_net": "Net-(U2-EN)",
+          "reached_nets": [
+            "Net-(U2-EN)"
+          ],
+          "auto_named_nets": [],
+          "parts": [
+            {
+              "reference": "R1",
+              "value": "100K",
+              "kind": "resistor",
+              "net_a": "Net-(U2-VIN)",
+              "net_b": "Net-(U2-EN)",
+              "at_mm": [
+                74.58,
+                135.57
+              ],
+              "pads": [
+                {
+                  "pad": "1",
+                  "net_name": "Net-(U2-VIN)",
+                  "at_mm": [
+                    73.755,
+                    135.57
+                  ]
+                },
+                {
+                  "pad": "2",
+                  "net_name": "Net-(U2-EN)",
+                  "at_mm": [
+                    75.405,
+                    135.57
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "si_geometry": [
+    {
+      "ic": "U2",
+      "nets": {
+        "sw": "Net-(U2-SW)",
+        "fb": "Net-(U2-FB)",
+        "vin": "Net-(U2-VIN)",
+        "boot": "Net-(U2-BST)",
+        "vout": "+3V3",
+        "en": "Net-(U2-EN)",
+        "lx": null,
+        "has_boot_pin": true,
+        "switch_alias": "SW"
+      },
+      "spacing_mm": 2.0698,
+      "coupled_length_mm": 5.0,
+      "shield_factor": 1.0,
+      "shield_notes": "No F.Cu GNDA/AGND/GND copper crosses the shortest SW–FB path (2.070 mm). Inner-layer analog ground under FB is a return plane, not a coplanar guard.",
+      "clearance_source": "primary_edge:pad"
+    }
+  ],
+  "two_pin_parts": [
+    {
+      "reference": "C11",
+      "value": "100nF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "/DBG_3.3V",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C1",
+      "value": "10uF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "Net-(U2-VIN)",
+        "GND"
+      ]
+    },
+    {
+      "reference": "D1",
+      "value": "SS14",
+      "kind": "diode",
+      "nets": [
+        "/DBG_3.3V",
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "C13",
+      "value": "100nF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "/DBG_3.3V",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R4",
+      "value": "10K",
+      "kind": "resistor",
+      "nets": [
+        "GND",
+        "Net-(U1-BOOT0)"
+      ]
+    },
+    {
+      "reference": "R6",
+      "value": "220R",
+      "kind": "resistor",
+      "nets": [
+        "Net-(D3-K)",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C6",
+      "value": "22uF/10V",
+      "kind": "capacitor",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C14",
+      "value": "100nF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "/DBG_3.3V",
+        "GND"
+      ]
+    },
+    {
+      "reference": "D3",
+      "value": "LED",
+      "kind": "diode",
+      "nets": [
+        "Net-(D3-K)",
+        "/ERROR_LED"
+      ]
+    },
+    {
+      "reference": "D2",
+      "value": "LED",
+      "kind": "diode",
+      "nets": [
+        "Net-(D2-K)",
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "C3",
+      "value": "100nF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "Net-(U2-VIN)",
+        "GND"
+      ]
+    },
+    {
+      "reference": "P1",
+      "value": "WJ127-5.0-2P",
+      "kind": "other",
+      "nets": [
+        "Net-(U2-VIN)",
+        "GND"
+      ]
+    },
+    {
+      "reference": "L1",
+      "value": "4.7uH",
+      "kind": "inductor",
+      "nets": [
+        "Net-(U2-SW)",
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "R2",
+      "value": "33.2K",
+      "kind": "resistor",
+      "nets": [
+        "+3V3",
+        "Net-(U2-FB)"
+      ]
+    },
+    {
+      "reference": "C5",
+      "value": "22uF/10V",
+      "kind": "capacitor",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C8",
+      "value": "15pF/50V",
+      "kind": "capacitor",
+      "nets": [
+        "Net-(U1-PD1)",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R3",
+      "value": "10K",
+      "kind": "resistor",
+      "nets": [
+        "Net-(U2-FB)",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "100K",
+      "kind": "resistor",
+      "nets": [
+        "Net-(U2-VIN)",
+        "Net-(U2-EN)"
+      ]
+    },
+    {
+      "reference": "C2",
+      "value": "10uF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "Net-(U2-VIN)",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R5",
+      "value": "220R",
+      "kind": "resistor",
+      "nets": [
+        "Net-(D2-K)",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C10",
+      "value": "100nF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "/DBG_3.3V",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C12",
+      "value": "100nF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "/DBG_3.3V",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C9",
+      "value": "15pF/50V",
+      "kind": "capacitor",
+      "nets": [
+        "Net-(U1-PD0)",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C15",
+      "value": "1uF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "/DBG_3.3V",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C7",
+      "value": "100nF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "GND",
+        "Net-(U1-NRST)"
+      ]
+    },
+    {
+      "reference": "C4",
+      "value": "100nF/25V",
+      "kind": "capacitor",
+      "nets": [
+        "Net-(U2-SW)",
+        "Net-(U2-BST)"
+      ]
+    }
+  ],
+  "ref_map": {
+    "F.Cu": {
+      "signal_layer": "F.Cu",
+      "primary_ref": "B.Cu",
+      "coplanar_ref": "F.Cu"
+    },
+    "B.Cu": {
+      "signal_layer": "B.Cu",
+      "primary_ref": "F.Cu",
+      "coplanar_ref": "B.Cu"
+    }
+  }
+}
